@@ -37,15 +37,17 @@ export function DesktopSidebar({ collapsed, onClose }) {
     <aside
       aria-label="Primary Sidebar Navigation"
       className={`${
-        collapsed ? "w-64 fixed inset-y-0 left-0 z-40 shadow-2xl" : "w-64 shrink-0"
-      } bg-[#091526] border-r border-slate-800 flex flex-col h-full`}
+        collapsed ? "w-64 fixed inset-y-0 left-0 z-40 shadow-xl" : "w-64 shrink-0"
+      } bg-[#FFFFFF] border-r border-[#DFE6E2] flex flex-col h-full`}
     >
-      <div className="h-14 px-4 flex items-center justify-between border-b border-slate-800">
+      <div className="h-14 px-4 flex items-center justify-between border-b border-[#DFE6E2]">
         <div className="flex items-center gap-2.5">
-          <Activity className="w-5 h-5 text-cyan-400" aria-hidden="true" />
+          <div className="w-8 h-8 rounded-lg bg-[#245B57] text-white flex items-center justify-center shadow-sm">
+            <Activity className="w-4 h-4" aria-hidden="true" />
+          </div>
           <div>
-            <span className="font-bold tracking-wide text-white text-sm">RESQ-AI</span>
-            <p className="text-[10px] text-cyan-400/90 uppercase tracking-wider">Chennai CMA Ops</p>
+            <span className="font-bold tracking-wide text-[#263238] text-sm">RESQ-AI</span>
+            <p className="text-[10px] text-[#245B57] font-semibold uppercase tracking-wider">Chennai CMA Ops</p>
           </div>
         </div>
         {onClose && (
@@ -53,7 +55,7 @@ export function DesktopSidebar({ collapsed, onClose }) {
             type="button"
             onClick={onClose}
             aria-label="Close navigation sidebar"
-            className="p-2 rounded-lg text-slate-300 hover:bg-slate-800 lg:hidden"
+            className="p-2 rounded-lg text-[#455A64] hover:bg-[#F7F9F7] lg:hidden"
           >
             <X className="w-5 h-5" />
           </button>
@@ -70,10 +72,10 @@ export function DesktopSidebar({ collapsed, onClose }) {
               end={item.to === "/"}
               onClick={onClose}
               className={({ isActive }) =>
-                `flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors min-h-[40px] ${
+                `flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-colors min-h-[40px] ${
                   isActive
-                    ? "bg-cyan-500/15 text-cyan-300 border border-cyan-500/30"
-                    : "text-slate-300 hover:bg-slate-800/70 hover:text-white border border-transparent"
+                    ? "bg-[#245B57] text-white shadow-sm"
+                    : "text-[#263238] hover:bg-[#B8D8CC]/35 hover:text-[#245B57]"
                 }`
               }
             >
@@ -84,8 +86,8 @@ export function DesktopSidebar({ collapsed, onClose }) {
         })}
       </nav>
 
-      <div className="p-3 border-t border-slate-800 text-[11px] text-slate-400 space-y-1">
-        <div className="font-semibold text-cyan-300">NAVIC_ONLY Positioning</div>
+      <div className="p-3 m-3 rounded-xl bg-[#F7F9F7] border border-[#DFE6E2] text-[11px] text-[#455A64] space-y-0.5">
+        <div className="font-semibold text-[#245B57]">NAVIC_ONLY Positioning</div>
         <div>No GPS / Multi-GNSS fallback</div>
       </div>
     </aside>

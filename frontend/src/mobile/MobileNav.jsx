@@ -15,7 +15,7 @@ export function MobileBottomNav() {
   return (
     <nav
       aria-label="Mobile Primary Navigation"
-      className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-[#091526]/95 backdrop-blur border-t border-slate-800 grid grid-cols-5 h-16 px-1"
+      className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-[#FFFFFF]/95 backdrop-blur border-t border-[#DFE6E2] shadow-[0_-2px_10px_rgba(38,50,56,0.06)] grid grid-cols-5 h-16 px-1"
     >
       {MOBILE_PRIMARY.map((item) => {
         const Icon = item.icon;
@@ -26,7 +26,7 @@ export function MobileBottomNav() {
             end={item.to === "/"}
             className={({ isActive }) =>
               `flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium rounded-lg ${
-                isActive ? "text-cyan-400" : "text-slate-400 hover:text-slate-200"
+                isActive ? "text-[#245B57] font-semibold" : "text-[#546E7A] hover:text-[#263238]"
               }`
             }
           >
@@ -43,15 +43,15 @@ export function MobileSecondaryDrawer({ open, onClose }) {
   if (!open) return null;
   return (
     <div className="fixed inset-0 z-50 md:hidden flex" role="dialog" aria-modal="true" aria-label="All RESQ-AI sections">
-      <div className="fixed inset-0 bg-black/60" onClick={onClose} />
-      <div className="relative w-72 max-w-[85vw] bg-[#091526] border-r border-slate-800 h-full flex flex-col z-10">
-        <div className="h-14 px-4 flex items-center justify-between border-b border-slate-800">
-          <span className="font-bold text-white text-sm">RESQ-AI Modules</span>
+      <div className="fixed inset-0 bg-[#263238]/40" onClick={onClose} />
+      <div className="relative w-72 max-w-[85vw] bg-[#FFFFFF] border-r border-[#DFE6E2] h-full flex flex-col z-10 shadow-xl">
+        <div className="h-14 px-4 flex items-center justify-between border-b border-[#DFE6E2]">
+          <span className="font-bold text-[#245B57] text-sm">RESQ-AI Modules</span>
           <button
             type="button"
             onClick={onClose}
             aria-label="Close menu"
-            className="p-2 rounded-lg text-slate-300 hover:bg-slate-800 min-w-[40px] min-h-[40px] flex items-center justify-center"
+            className="p-2 rounded-lg text-[#455A64] hover:bg-[#F7F9F7] min-w-[40px] min-h-[40px] flex items-center justify-center"
           >
             <X className="w-5 h-5" />
           </button>
@@ -66,8 +66,10 @@ export function MobileSecondaryDrawer({ open, onClose }) {
                 end={item.to === "/"}
                 onClick={onClose}
                 className={({ isActive }) =>
-                  `flex items-center gap-3 px-3 py-3 rounded-lg text-sm font-medium min-h-[44px] ${
-                    isActive ? "bg-cyan-500/15 text-cyan-300" : "text-slate-300 hover:bg-slate-800"
+                  `flex items-center gap-3 px-3 py-3 rounded-xl text-sm font-medium min-h-[44px] ${
+                    isActive
+                      ? "bg-[#245B57] text-white"
+                      : "text-[#263238] hover:bg-[#B8D8CC]/35"
                   }`
                 }
               >
@@ -88,7 +90,7 @@ export function MobileMenuTrigger({ onOpen }) {
       type="button"
       onClick={onOpen}
       aria-label="Open navigation menu"
-      className="lg:hidden p-2 rounded-lg text-slate-200 hover:bg-slate-800 min-w-[40px] min-h-[40px] flex items-center justify-center"
+      className="lg:hidden p-2 rounded-lg text-[#263238] hover:bg-[#F7F9F7] min-w-[40px] min-h-[40px] flex items-center justify-center"
     >
       <Menu className="w-5 h-5" />
     </button>

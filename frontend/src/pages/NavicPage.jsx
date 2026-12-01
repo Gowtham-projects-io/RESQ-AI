@@ -61,19 +61,18 @@ export default function NavicPage({ navicStatus, onRefreshNavic }) {
   return (
     <div className="space-y-5 max-w-4xl">
       <div>
-        <h1 className="text-xl font-bold text-white">NavIC-Only Positioning & Validation</h1>
-        <p className="text-xs sm:text-sm text-slate-400">
+        <h1 className="text-xl font-bold text-[#263238]">NavIC-Only Positioning & Validation</h1>
+        <p className="text-xs sm:text-sm text-[#546E7A]">
           Exclusive ISRO NavIC positioning. GPS, GLONASS, Galileo, BeiDou, QZSS, multi-constellation, and browser geolocation are strictly prohibited.
         </p>
       </div>
 
-      {/* Hardware Status Banner */}
       <div
         role="status"
-        className={`p-4 rounded-xl border ${
+        className={`p-4 rounded-2xl border shadow-sm ${
           navicStatus?.connected
-            ? "bg-emerald-950/40 border-emerald-500/40 text-emerald-200"
-            : "bg-amber-950/40 border-amber-500/40 text-amber-200"
+            ? "bg-[#43866A]/12 border-[#43866A]/45 text-[#1F513C]"
+            : "bg-[#E9B44C]/20 border-[#E9B44C]/65 text-[#6E4B0A]"
         }`}
       >
         <div className="font-bold text-sm flex items-center gap-2">
@@ -86,12 +85,12 @@ export default function NavicPage({ navicStatus, onRefreshNavic }) {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-        <form onSubmit={handleConnect} className="bg-[#0c1a2e] border border-slate-800 rounded-xl p-4 space-y-3">
-          <h2 className="text-sm font-semibold text-white flex items-center gap-2">
-            <PlugZap className="w-4 h-4 text-cyan-400" /> Serial NavIC Receiver Connection
+        <form onSubmit={handleConnect} className="bg-[#FFFFFF] border border-[#DFE6E2] rounded-2xl p-4 sm:p-5 space-y-3 shadow-sm">
+          <h2 className="text-sm font-semibold text-[#263238] flex items-center gap-2">
+            <PlugZap className="w-4 h-4 text-[#245B57]" /> Serial NavIC Receiver Connection
           </h2>
           <div>
-            <label htmlFor="serial-port" className="block text-xs text-slate-300 mb-1">
+            <label htmlFor="serial-port" className="block text-xs font-semibold text-[#263238] mb-1">
               Serial Port (e.g., COM3 or /dev/ttyUSB0)
             </label>
             <input
@@ -100,11 +99,11 @@ export default function NavicPage({ navicStatus, onRefreshNavic }) {
               value={serialPort}
               onChange={(e) => setSerialPort(e.target.value)}
               placeholder="COM3"
-              className="w-full bg-[#091526] border border-slate-700 rounded-lg px-3 py-2 text-sm text-white min-h-[42px]"
+              className="w-full bg-[#F7F9F7] border border-[#DFE6E2] rounded-xl px-3 py-2 text-sm text-[#263238] min-h-[42px]"
             />
           </div>
           <div>
-            <label htmlFor="baud-rate" className="block text-xs text-slate-300 mb-1">
+            <label htmlFor="baud-rate" className="block text-xs font-semibold text-[#263238] mb-1">
               Baud Rate
             </label>
             <input
@@ -112,33 +111,33 @@ export default function NavicPage({ navicStatus, onRefreshNavic }) {
               type="number"
               value={baudRate}
               onChange={(e) => setBaudRate(e.target.value)}
-              className="w-full bg-[#091526] border border-slate-700 rounded-lg px-3 py-2 text-sm text-white min-h-[42px]"
+              className="w-full bg-[#F7F9F7] border border-[#DFE6E2] rounded-xl px-3 py-2 text-sm text-[#263238] min-h-[42px]"
             />
           </div>
           <button
             type="submit"
             disabled={busy}
-            className="px-4 py-2.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white text-sm font-semibold min-h-[44px]"
+            className="px-4 py-2.5 rounded-xl bg-[#245B57] hover:bg-[#1B4643] text-white text-sm font-semibold min-h-[44px] shadow-sm"
           >
             Connect NavIC Receiver
           </button>
         </form>
 
-        <form onSubmit={handleSubmitPayload} className="bg-[#0c1a2e] border border-slate-800 rounded-xl p-4 space-y-3">
+        <form onSubmit={handleSubmitPayload} className="bg-[#FFFFFF] border border-[#DFE6E2] rounded-2xl p-4 sm:p-5 space-y-3 shadow-sm">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <h2 className="text-sm font-semibold text-white">NavIC Log / NMEA / RINEX Validator</h2>
+            <h2 className="text-sm font-semibold text-[#263238]">NavIC Log / NMEA / RINEX Validator</h2>
             <div className="flex gap-2">
               <button
                 type="button"
                 onClick={() => { setPayload(HISTORICAL_NAVIC_SAMPLE); setIsHistorical(true); }}
-                className="text-[11px] px-2 py-1 rounded bg-slate-800 text-cyan-300"
+                className="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-[#B8D8CC]/45 text-[#245B57]"
               >
                 Load NavIC Demo
               </button>
               <button
                 type="button"
                 onClick={() => { setPayload(REJECTED_GPS_SAMPLE); setIsHistorical(false); }}
-                className="text-[11px] px-2 py-1 rounded bg-slate-800 text-red-300"
+                className="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-[#E76F51]/15 text-[#9E351B]"
               >
                 Test GPS Rejection
               </button>
@@ -150,15 +149,15 @@ export default function NavicPage({ navicStatus, onRefreshNavic }) {
             value={payload}
             onChange={(e) => setPayload(e.target.value)}
             aria-label="NavIC receiver payload"
-            className="w-full bg-[#091526] border border-slate-700 rounded-lg p-2.5 text-xs font-mono text-slate-100"
+            className="w-full bg-[#F7F9F7] border border-[#DFE6E2] rounded-xl p-2.5 text-xs font-mono text-[#263238]"
           />
 
-          <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#263238]">
             <select
               value={fmt}
               onChange={(e) => setFmt(e.target.value)}
               aria-label="Payload format"
-              className="bg-[#091526] border border-slate-700 rounded-lg px-2.5 py-1.5 text-white min-h-[38px]"
+              className="bg-[#F7F9F7] border border-[#DFE6E2] rounded-xl px-2.5 py-1.5 text-[#263238] min-h-[38px]"
             >
               <option value="auto">Auto-detect</option>
               <option value="nmea">NMEA 0183</option>
@@ -172,7 +171,7 @@ export default function NavicPage({ navicStatus, onRefreshNavic }) {
                 type="checkbox"
                 checked={isHistorical}
                 onChange={(e) => setIsHistorical(e.target.checked)}
-                className="accent-cyan-400"
+                className="accent-[#245B57]"
               />
               <span>Historical demonstration log (not live)</span>
             </label>
@@ -181,7 +180,7 @@ export default function NavicPage({ navicStatus, onRefreshNavic }) {
           <button
             type="submit"
             disabled={busy}
-            className="px-4 py-2.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white text-sm font-semibold min-h-[44px]"
+            className="px-4 py-2.5 rounded-xl bg-[#245B57] hover:bg-[#1B4643] text-white text-sm font-semibold min-h-[44px] shadow-sm"
           >
             Validate & Store Observation
           </button>
@@ -189,29 +188,29 @@ export default function NavicPage({ navicStatus, onRefreshNavic }) {
       </div>
 
       {result && (
-        <div className="bg-[#0c1a2e] border border-slate-800 rounded-xl p-4 space-y-2 text-xs">
+        <div className="bg-[#FFFFFF] border border-[#DFE6E2] rounded-2xl p-4 space-y-2 text-xs shadow-sm">
           {result.error ? (
-            <div className="text-red-300">{result.error}</div>
+            <div className="text-[#9E351B] font-medium">{result.error}</div>
           ) : (
             <>
-              <div className="font-semibold text-white">
+              <div className="font-semibold text-[#263238]">
                 Accepted: {result.accepted_count} • Rejected: {result.rejected_count} • System: {result.positioning_system}
               </div>
               {result.observations?.map((o) => (
-                <div key={o.id} className="p-2.5 rounded bg-[#091526] border border-slate-800 flex items-start gap-2">
+                <div key={o.id} className="p-3 rounded-xl bg-[#F7F9F7] border border-[#DFE6E2] flex items-start gap-2">
                   {o.validation_status === "rejected" || o.validation_status === "stale" || o.validation_status === "unverified" ? (
-                    <XCircle className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />
+                    <XCircle className="w-4 h-4 text-[#E76F51] shrink-0 mt-0.5" />
                   ) : (
-                    <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                    <ShieldCheck className="w-4 h-4 text-[#43866A] shrink-0 mt-0.5" />
                   )}
                   <div>
-                    <div className="font-semibold text-white">
+                    <div className="font-semibold text-[#263238]">
                       {o.validation_status} — Constellation: {o.constellation_source}
                     </div>
                     {o.rejection_reason ? (
-                      <div className="text-red-300">{o.rejection_reason}</div>
+                      <div className="text-[#9E351B]">{o.rejection_reason}</div>
                     ) : (
-                      <div className="text-slate-300">
+                      <div className="text-[#455A64]">
                         Lat: {o.latitude}, Lon: {o.longitude}, Alt: {o.altitude}m, Sats: {o.satellites_used}
                       </div>
                     )}

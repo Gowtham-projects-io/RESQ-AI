@@ -58,8 +58,8 @@ export default function OverviewPage({ selectedZone, navicStatus, onRefreshGloba
     <div className="space-y-6">
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
         <div>
-          <h1 className="text-xl sm:text-2xl font-bold text-white">RESQ-AI Command Overview</h1>
-          <p className="text-xs sm:text-sm text-slate-400">
+          <h1 className="text-xl sm:text-2xl font-bold text-[#263238]">RESQ-AI Command Overview</h1>
+          <p className="text-xs sm:text-sm text-[#546E7A]">
             Expanded Chennai Metropolitan Area (~5,904 km²) • Scope: {selectedZone || "All CMA Zones"}
           </p>
         </div>
@@ -67,7 +67,7 @@ export default function OverviewPage({ selectedZone, navicStatus, onRefreshGloba
           type="button"
           onClick={handleDemoStage}
           disabled={demoBusy}
-          className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 disabled:opacity-60 text-white text-sm font-semibold min-h-[44px]"
+          className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#245B57] hover:bg-[#1B4643] disabled:opacity-60 text-white text-sm font-semibold min-h-[44px] shadow-sm transition-colors"
         >
           <Play className="w-4 h-4" aria-hidden="true" />
           {demoBusy ? "Staging Demo..." : "Load Historical Demo Sample"}
@@ -75,13 +75,13 @@ export default function OverviewPage({ selectedZone, navicStatus, onRefreshGloba
       </div>
 
       {demoMsg && (
-        <div role="status" className="p-3 rounded-lg bg-cyan-950/60 border border-cyan-500/40 text-cyan-200 text-xs sm:text-sm">
+        <div role="status" className="p-3.5 rounded-xl bg-[#B8D8CC]/35 border border-[#245B57]/30 text-[#245B57] text-xs sm:text-sm font-medium">
           {demoMsg}
         </div>
       )}
 
       {error && (
-        <div role="alert" className="p-3 rounded-lg bg-red-950/60 border border-red-500/40 text-red-200 text-xs sm:text-sm">
+        <div role="alert" className="p-3.5 rounded-xl bg-[#E76F51]/15 border border-[#E76F51]/50 text-[#9E351B] text-xs sm:text-sm font-medium">
           {error}
         </div>
       )}
@@ -92,14 +92,14 @@ export default function OverviewPage({ selectedZone, navicStatus, onRefreshGloba
           value={s.people_detected ?? 0}
           subtitle="Visual detections only (not confirmed victims)"
           icon={Users}
-          accent="cyan"
+          accent="teal"
         />
         <MetricCard
           label="Vehicles Detected"
           value={s.vehicles_detected ?? 0}
           subtitle="Cars, buses, trucks, motorcycles, boats"
           icon={Car}
-          accent="cyan"
+          accent="teal"
         />
         <MetricCard
           label="High-Priority Zones"
@@ -118,43 +118,43 @@ export default function OverviewPage({ selectedZone, navicStatus, onRefreshGloba
       </ResponsiveGrid>
 
       <ResponsiveGrid cols={2}>
-        <section className="bg-[#0c1a2e] border border-slate-800 rounded-xl p-4">
+        <section className="bg-[#FFFFFF] border border-[#DFE6E2] rounded-2xl p-4 sm:p-5 shadow-sm">
           <div className="flex items-center justify-between mb-3">
-            <h2 className="text-sm font-semibold text-white flex items-center gap-2">
-              <Activity className="w-4 h-4 text-cyan-400" aria-hidden="true" />
+            <h2 className="text-sm font-semibold text-[#263238] flex items-center gap-2">
+              <Activity className="w-4 h-4 text-[#245B57]" aria-hidden="true" />
               Processed Records Breakdown
             </h2>
-            <span className="text-xs text-slate-400">SQLite Live Counts</span>
+            <span className="text-xs text-[#546E7A]">SQLite Live Counts</span>
           </div>
           <div className="h-56 w-full">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={chartData}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-                <XAxis dataKey="name" stroke="#94a3b8" fontSize={12} />
-                <YAxis stroke="#94a3b8" fontSize={12} allowDecimals={false} />
-                <Tooltip contentStyle={{ backgroundColor: "#091526", borderColor: "#1e293b", color: "#f8fafc" }} />
-                <Bar dataKey="count" fill="#38bdf8" radius={[6, 6, 0, 0]} />
+                <CartesianGrid strokeDasharray="3 3" stroke="#DFE6E2" />
+                <XAxis dataKey="name" stroke="#546E7A" fontSize={12} />
+                <YAxis stroke="#546E7A" fontSize={12} allowDecimals={false} />
+                <Tooltip contentStyle={{ backgroundColor: "#FFFFFF", borderColor: "#DFE6E2", color: "#263238", borderRadius: "10px" }} />
+                <Bar dataKey="count" fill="#245B57" radius={[6, 6, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
         </section>
 
-        <section className="bg-[#0c1a2e] border border-slate-800 rounded-xl p-4 space-y-3">
+        <section className="bg-[#FFFFFF] border border-[#DFE6E2] rounded-2xl p-4 sm:p-5 shadow-sm space-y-3">
           <div className="flex items-center justify-between">
-            <h2 className="text-sm font-semibold text-white flex items-center gap-2">
-              <Cpu className="w-4 h-4 text-cyan-400" aria-hidden="true" />
+            <h2 className="text-sm font-semibold text-[#263238] flex items-center gap-2">
+              <Cpu className="w-4 h-4 text-[#245B57]" aria-hidden="true" />
               Model Availability & Memory
             </h2>
-            <span className="text-xs text-slate-400">
+            <span className="text-xs text-[#546E7A]">
               Free RAM: {models?.ram_available_gb ?? "—"} / {models?.ram_total_gb ?? "—"} GB
             </span>
           </div>
           <div className="space-y-2">
             {(models?.models || []).map((m) => (
-              <div key={m.key} className="flex items-center justify-between gap-2 p-2.5 rounded-lg bg-[#091526] border border-slate-800">
+              <div key={m.key} className="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-[#F7F9F7] border border-[#DFE6E2]">
                 <div className="min-w-0">
-                  <div className="text-xs sm:text-sm font-medium text-white truncate">{m.name}</div>
-                  <div className="text-[11px] text-slate-400 truncate">{m.checkpoint_path || "Not configured"}</div>
+                  <div className="text-xs sm:text-sm font-medium text-[#263238] truncate">{m.name}</div>
+                  <div className="text-[11px] text-[#546E7A] truncate">{m.checkpoint_path || "Not configured"}</div>
                 </div>
                 <ModelStatusBadge status={m.status} />
               </div>
@@ -163,31 +163,31 @@ export default function OverviewPage({ selectedZone, navicStatus, onRefreshGloba
         </section>
       </ResponsiveGrid>
 
-      <section className="bg-[#0c1a2e] border border-slate-800 rounded-xl p-4">
-        <h2 className="text-sm font-semibold text-white mb-3 flex items-center gap-2">
-          <Waves className="w-4 h-4 text-cyan-400" aria-hidden="true" />
+      <section className="bg-[#FFFFFF] border border-[#DFE6E2] rounded-2xl p-4 sm:p-5 shadow-sm">
+        <h2 className="text-sm font-semibold text-[#263238] mb-3 flex items-center gap-2">
+          <Waves className="w-4 h-4 text-[#245B57]" aria-hidden="true" />
           Latest Processing Activity
         </h2>
         {!report?.recent_uploads?.length ? (
-          <p className="text-xs sm:text-sm text-slate-400">
+          <p className="text-xs sm:text-sm text-[#546E7A]">
             No processed disaster files recorded yet. Upload imagery or load the labeled historical demo sample.
           </p>
         ) : (
           <div className="space-y-2">
             {report.recent_uploads.map((u) => (
-              <div key={u.id} className="flex flex-wrap items-center justify-between gap-2 p-2.5 rounded-lg bg-[#091526] border border-slate-800 text-xs">
+              <div key={u.id} className="flex flex-wrap items-center justify-between gap-2 p-3 rounded-xl bg-[#F7F9F7] border border-[#DFE6E2] text-xs">
                 <div className="flex items-center gap-2 min-w-0">
-                  <span className="font-semibold text-white truncate">{u.filename}</span>
+                  <span className="font-semibold text-[#263238] truncate">{u.filename}</span>
                   {Boolean(u.is_demo) && (
-                    <span className="px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/40 text-[10px]">
+                    <span className="px-2 py-0.5 rounded-full bg-[#E9B44C]/25 text-[#6E4B0A] border border-[#E9B44C]/60 text-[10px] font-semibold">
                       DEMO
                     </span>
                   )}
                 </div>
-                <div className="text-slate-400 flex items-center gap-3">
+                <div className="text-[#546E7A] flex items-center gap-3">
                   <span>{u.file_type}</span>
                   <span>{u.geographical_area || "CMA"}</span>
-                  <span className="text-cyan-300">{u.processing_status}</span>
+                  <span className="text-[#245B57] font-semibold">{u.processing_status}</span>
                 </div>
               </div>
             ))}

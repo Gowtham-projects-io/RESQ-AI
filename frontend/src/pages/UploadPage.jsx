@@ -38,23 +38,23 @@ export default function UploadPage({ zones, selectedZone }) {
   return (
     <div className="space-y-5 max-w-3xl">
       <div>
-        <h1 className="text-xl font-bold text-white">Disaster Data Upload</h1>
-        <p className="text-xs sm:text-sm text-slate-400">
+        <h1 className="text-xl font-bold text-[#263238]">Disaster Data Upload</h1>
+        <p className="text-xs sm:text-sm text-[#546E7A]">
           Upload UAV images (JPG/PNG), UAV videos (MP4), satellite GeoTIFFs, or NavIC/camera metadata (JSON/CSV).
         </p>
       </div>
 
-      <form onSubmit={handleSubmit} className="bg-[#0c1a2e] border border-slate-800 rounded-xl p-4 sm:p-6 space-y-4">
+      <form onSubmit={handleSubmit} className="bg-[#FFFFFF] border border-[#DFE6E2] rounded-2xl p-4 sm:p-6 space-y-4 shadow-sm">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label htmlFor="upload-zone" className="block text-xs font-medium text-slate-300 mb-1.5">
+            <label htmlFor="upload-zone" className="block text-xs font-semibold text-[#263238] mb-1.5">
               Chennai CMA Study Zone
             </label>
             <select
               id="upload-zone"
               value={zone}
               onChange={(e) => setZone(e.target.value)}
-              className="w-full bg-[#091526] border border-slate-700 rounded-lg px-3 py-2 text-sm text-white min-h-[44px]"
+              className="w-full bg-[#F7F9F7] border border-[#DFE6E2] rounded-xl px-3 py-2 text-sm text-[#263238] min-h-[44px]"
             >
               <option value="">All CMA / Unspecified</option>
               {zones.map((z) => (
@@ -66,21 +66,20 @@ export default function UploadPage({ zones, selectedZone }) {
           </div>
 
           <div className="flex items-end">
-            <label className="flex items-center gap-2.5 p-2.5 rounded-lg bg-[#091526] border border-slate-700 w-full min-h-[44px] cursor-pointer text-xs sm:text-sm">
+            <label className="flex items-center gap-2.5 p-2.5 rounded-xl bg-[#F7F9F7] border border-[#DFE6E2] w-full min-h-[44px] cursor-pointer text-xs sm:text-sm text-[#263238]">
               <input
                 type="checkbox"
                 checked={isDemo}
                 onChange={(e) => setIsDemo(e.target.checked)}
-                className="accent-cyan-400 w-4 h-4"
+                className="accent-[#245B57] w-4 h-4"
               />
               <span>Label as Historical Demonstration Sample</span>
             </label>
           </div>
         </div>
 
-        {/* Standard File Picker */}
         <div>
-          <label htmlFor="disaster-file" className="block text-xs font-medium text-slate-300 mb-1.5">
+          <label htmlFor="disaster-file" className="block text-xs font-semibold text-[#263238] mb-1.5">
             Select File (JPG, JPEG, PNG, MP4, GeoTIFF, JSON, CSV)
           </label>
           <input
@@ -88,13 +87,12 @@ export default function UploadPage({ zones, selectedZone }) {
             type="file"
             accept=".jpg,.jpeg,.png,.mp4,.tif,.tiff,.geotiff,.json,.csv"
             onChange={(e) => setFile(e.target.files?.[0] || null)}
-            className="block w-full text-xs sm:text-sm text-slate-300 file:mr-3 file:py-2.5 file:px-4 file:rounded-lg file:border-0 file:bg-cyan-600 file:text-white file:font-semibold hover:file:bg-cyan-500 bg-[#091526] border border-slate-700 rounded-lg p-1.5"
+            className="block w-full text-xs sm:text-sm text-[#263238] file:mr-3 file:py-2.5 file:px-4 file:rounded-lg file:border-0 file:bg-[#245B57] file:text-white file:font-semibold hover:file:bg-[#1B4643] bg-[#F7F9F7] border border-[#DFE6E2] rounded-xl p-1.5"
           />
         </div>
 
-        {/* Mobile Camera Capture (where supported by browser) */}
         <div className="flex flex-wrap items-center gap-3">
-          <label className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-[#091526] border border-slate-700 hover:border-cyan-500 text-xs sm:text-sm text-cyan-300 font-medium cursor-pointer min-h-[44px]">
+          <label className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#B8D8CC]/35 border border-[#245B57]/30 hover:bg-[#B8D8CC]/55 text-xs sm:text-sm text-[#245B57] font-semibold cursor-pointer min-h-[44px]">
             <Camera className="w-4 h-4" aria-hidden="true" />
             <span>Capture Image (Mobile Camera)</span>
             <input
@@ -105,30 +103,30 @@ export default function UploadPage({ zones, selectedZone }) {
               className="sr-only"
             />
           </label>
-          <span className="text-[11px] text-slate-400">
+          <span className="text-[11px] text-[#546E7A]">
             Camera capture availability depends on mobile browser permissions; desktop falls back to file picker.
           </span>
         </div>
 
         {file && (
-          <div className="p-3 rounded-lg bg-[#091526] border border-slate-800 text-xs text-slate-300">
-            Selected: <strong className="text-white">{file.name}</strong> ({(file.size / 1024).toFixed(1)} KB)
+          <div className="p-3 rounded-xl bg-[#F7F9F7] border border-[#DFE6E2] text-xs text-[#455A64]">
+            Selected: <strong className="text-[#263238]">{file.name}</strong> ({(file.size / 1024).toFixed(1)} KB)
           </div>
         )}
 
         {uploading && (
           <div className="space-y-1">
-            <div className="w-full bg-slate-800 rounded-full h-2.5 overflow-hidden">
-              <div className="bg-cyan-400 h-2.5 transition-all" style={{ width: `${progress}%` }} />
+            <div className="w-full bg-[#DFE6E2] rounded-full h-2.5 overflow-hidden">
+              <div className="bg-[#245B57] h-2.5 transition-all" style={{ width: `${progress}%` }} />
             </div>
-            <p className="text-xs text-cyan-300">Uploading... {progress}%</p>
+            <p className="text-xs text-[#245B57] font-medium">Uploading... {progress}%</p>
           </div>
         )}
 
         <button
           type="submit"
           disabled={uploading}
-          className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 disabled:opacity-60 text-white text-sm font-semibold min-h-[44px]"
+          className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-[#245B57] hover:bg-[#1B4643] disabled:opacity-60 text-white text-sm font-semibold min-h-[44px] shadow-sm"
         >
           <FileUp className="w-4 h-4" aria-hidden="true" />
           {uploading ? "Uploading..." : "Upload to RESQ-AI Backend"}
@@ -136,38 +134,38 @@ export default function UploadPage({ zones, selectedZone }) {
       </form>
 
       {error && (
-        <div role="alert" className="p-3 rounded-lg bg-red-950/60 border border-red-500/40 text-red-200 text-xs sm:text-sm flex items-start gap-2">
+        <div role="alert" className="p-3.5 rounded-xl bg-[#E76F51]/15 border border-[#E76F51]/50 text-[#9E351B] text-xs sm:text-sm flex items-start gap-2 font-medium">
           <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" />
           <span>{error}</span>
         </div>
       )}
 
       {uploadedRecord && (
-        <div role="status" className="p-4 rounded-xl bg-emerald-950/40 border border-emerald-500/40 text-emerald-200 text-xs sm:text-sm space-y-1">
+        <div role="status" className="p-4 rounded-2xl bg-[#43866A]/12 border border-[#43866A]/45 text-[#1F513C] text-xs sm:text-sm space-y-1">
           <div className="flex items-center gap-2 font-semibold">
             <CheckCircle2 className="w-4 h-4" />
             File uploaded (ID #{uploadedRecord.id}) — Ready for AI Inference
           </div>
-          <p className="text-emerald-300/90">
+          <p>
             Type: {uploadedRecord.file_type} • Zone: {uploadedRecord.geographical_area || "Unspecified"} • Note: File has NOT been analysed yet; open Object Detection, Flood Analysis, or Building Damage to run inference.
           </p>
         </div>
       )}
 
       {failedJobs.length > 0 && (
-        <section className="bg-[#0c1a2e] border border-amber-500/30 rounded-xl p-4 space-y-2">
+        <section className="bg-[#FFFFFF] border border-[#E9B44C] rounded-2xl p-4 space-y-2 shadow-sm">
           <div className="flex items-center justify-between">
-            <h2 className="text-xs sm:text-sm font-semibold text-amber-300 flex items-center gap-2">
+            <h2 className="text-xs sm:text-sm font-semibold text-[#6E4B0A] flex items-center gap-2">
               <RefreshCw className="w-4 h-4" /> Failed Upload Log (Re-select file to retry)
             </h2>
-            <button type="button" onClick={clearQueue} className="text-xs text-slate-400 hover:text-white">
+            <button type="button" onClick={clearQueue} className="text-xs text-[#546E7A] hover:text-[#263238]">
               Clear
             </button>
           </div>
           {failedJobs.map((j) => (
-            <div key={j.id} className="text-xs text-slate-300 flex justify-between gap-2 border-t border-slate-800 pt-2">
+            <div key={j.id} className="text-xs text-[#263238] flex justify-between gap-2 border-t border-[#DFE6E2] pt-2">
               <span className="truncate">{j.filename}</span>
-              <span className="text-amber-400 shrink-0">{j.error}</span>
+              <span className="text-[#9E351B] shrink-0">{j.error}</span>
             </div>
           ))}
         </section>

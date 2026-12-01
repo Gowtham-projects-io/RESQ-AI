@@ -18,7 +18,7 @@ export function ResponsiveGrid({ children, cols = 4, className = "" }) {
 
 export function ResponsiveTable({ children }) {
   return (
-    <div className="w-full overflow-x-auto rounded-xl border border-slate-800 bg-[#0c1a2e]">
+    <div className="w-full overflow-x-auto rounded-2xl border border-[#DFE6E2] bg-[#FFFFFF] shadow-sm">
       {children}
     </div>
   );

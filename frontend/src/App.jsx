@@ -19,7 +19,7 @@ const SettingsPage = lazy(() => import("./pages/SettingsPage"));
 
 function LoadingFallback() {
   return (
-    <div className="p-6 text-sm text-slate-400" role="status" aria-live="polite">
+    <div className="p-6 text-sm text-[#546E7A]" role="status" aria-live="polite">
       Loading RESQ-AI module...
     </div>
   );

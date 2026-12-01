@@ -58,11 +58,11 @@ export default function MapPage({ zones, selectedZone, onSelectZone, navicStatus
   const detections = mapData?.georeferenced_detections || [];
 
   return (
-    <div className={fullScreen ? "fixed inset-0 z-50 bg-[#07111e] p-3 flex flex-col gap-3" : "space-y-4"}>
+    <div className={fullScreen ? "fixed inset-0 z-50 bg-[#F7F9F7] p-3 flex flex-col gap-3" : "space-y-4"}>
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <h1 className="text-lg sm:text-xl font-bold text-white">Chennai CMA Geospatial Intelligence Map</h1>
-          <p className="text-xs text-slate-400">
+          <h1 className="text-lg sm:text-xl font-bold text-[#263238]">Chennai CMA Geospatial Intelligence Map</h1>
+          <p className="text-xs text-[#546E7A]">
             Expanded CMA (~5,904 km²) • Validated NavIC coordinates only •{" "}
             {navicStatus?.connected ? "NavIC Receiver Active" : "NavIC Disconnected (no live UAV pin)"}
           </p>
@@ -70,15 +70,14 @@ export default function MapPage({ zones, selectedZone, onSelectZone, navicStatus
         <button
           type="button"
           onClick={() => setFullScreen((f) => !f)}
-          className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-[#0c1a2e] border border-slate-700 text-xs font-semibold text-cyan-300 min-h-[40px]"
+          className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#FFFFFF] border border-[#DFE6E2] hover:bg-[#B8D8CC]/30 text-xs font-semibold text-[#245B57] min-h-[40px] shadow-sm"
         >
           {fullScreen ? <Minimize2 className="w-4 h-4" /> : <Maximize2 className="w-4 h-4" />}
           {fullScreen ? "Exit Fullscreen" : "Fullscreen Map"}
         </button>
       </div>
 
-      {/* Controls */}
-      <div className="bg-[#0c1a2e] border border-slate-800 rounded-xl p-3 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between">
+      <div className="bg-[#FFFFFF] border border-[#DFE6E2] rounded-2xl p-3 shadow-sm flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between">
         <div className="flex flex-wrap gap-2 text-xs">
           {[
             ["boundary", "CMA Boundary"],
@@ -90,13 +89,13 @@ export default function MapPage({ zones, selectedZone, onSelectZone, navicStatus
           ].map(([key, label]) => (
             <label
               key={key}
-              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-[#091526] border border-slate-700 cursor-pointer select-none min-h-[34px]"
+              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-[#F7F9F7] border border-[#DFE6E2] text-[#263238] cursor-pointer select-none min-h-[34px]"
             >
               <input
                 type="checkbox"
                 checked={layers[key]}
                 onChange={(e) => setLayers((prev) => ({ ...prev, [key]: e.target.checked }))}
-                className="accent-cyan-400"
+                className="accent-[#245B57]"
               />
               <span>{label}</span>
             </label>
@@ -104,19 +103,19 @@ export default function MapPage({ zones, selectedZone, onSelectZone, navicStatus
         </div>
 
         <div className="relative w-full sm:w-56">
-          <Search className="w-4 h-4 text-slate-400 absolute left-2.5 top-2.5" aria-hidden="true" />
+          <Search className="w-4 h-4 text-[#546E7A] absolute left-2.5 top-2.5" aria-hidden="true" />
           <input
             type="search"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search hospitals..."
             aria-label="Search hospitals in selected Chennai CMA zone"
-            className="w-full pl-8 pr-3 py-1.5 rounded-lg bg-[#091526] border border-slate-700 text-xs text-white min-h-[36px]"
+            className="w-full pl-8 pr-3 py-1.5 rounded-xl bg-[#F7F9F7] border border-[#DFE6E2] text-xs text-[#263238] min-h-[36px]"
           />
         </div>
       </div>
 
-      <div className={`${fullScreen ? "flex-1" : "h-[60vh] min-h-[360px]"} w-full rounded-xl overflow-hidden border border-slate-800`}>
+      <div className={`${fullScreen ? "flex-1" : "h-[60vh] min-h-[360px]"} w-full rounded-2xl overflow-hidden border border-[#DFE6E2] shadow-sm`}>
         <MapContainer center={mapCenter} zoom={mapZoom} className="h-full w-full" scrollWheelZoom touchZoom>
           <MapFocusUpdater center={mapCenter} zoom={mapZoom} />
           <TileLayer
@@ -128,9 +127,9 @@ export default function MapPage({ zones, selectedZone, onSelectZone, navicStatus
             <GeoJSON
               data={boundary}
               style={(feat) => ({
-                color: feat?.properties?.layer === "cma_legacy_boundary" ? "#f59e0b" : "#38bdf8",
-                weight: feat?.properties?.layer === "cma_legacy_boundary" ? 2 : 2,
-                fillOpacity: 0.06,
+                color: feat?.properties?.layer === "cma_legacy_boundary" ? "#E9B44C" : "#245B57",
+                weight: 2,
+                fillOpacity: 0.08,
               })}
               onEachFeature={(feat, layer) => {
                 layer.bindPopup(
@@ -147,7 +146,7 @@ export default function MapPage({ zones, selectedZone, onSelectZone, navicStatus
                 <GeoJSON
                   key={z.zone_name}
                   data={z.geometry}
-                  style={{ color: "#22d3ee", weight: 1.5, dashArray: "4 4", fillOpacity: 0.08 }}
+                  style={{ color: "#43866A", weight: 1.5, dashArray: "4 4", fillOpacity: 0.08 }}
                   eventHandlers={{ click: () => onSelectZone(z.zone_name) }}
                 />
               ))}
@@ -220,7 +219,7 @@ export default function MapPage({ zones, selectedZone, onSelectZone, navicStatus
       </div>
 
       {detections.length === 0 && (
-        <p className="text-xs text-slate-400">
+        <p className="text-xs text-[#546E7A]">
           No georeferenced detections on map yet. Coordinates are never fabricated; validate NavIC observations and run georeferencing to plot detections.
         </p>
       )}

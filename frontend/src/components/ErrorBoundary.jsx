@@ -13,13 +13,13 @@ export class ErrorBoundary extends React.Component {
   render() {
     if (this.state.hasError) {
       return (
-        <div role="alert" className="m-4 p-4 rounded-xl bg-red-950/50 border border-red-500/40 text-red-200">
-          <h2 className="text-sm font-semibold">Module Error</h2>
-          <p className="text-xs mt-1 text-red-300">{this.state.message}</p>
+        <div role="alert" className="m-4 p-4 rounded-2xl bg-[#FFFFFF] border border-[#E76F51] text-[#263238] shadow-sm">
+          <h2 className="text-sm font-semibold text-[#9E351B]">Module Error</h2>
+          <p className="text-xs mt-1 text-[#455A64]">{this.state.message}</p>
           <button
             type="button"
             onClick={() => this.setState({ hasError: false, message: "" })}
-            className="mt-3 px-3 py-1.5 rounded bg-red-600 hover:bg-red-500 text-xs font-medium text-white min-h-[36px]"
+            className="mt-3 px-3.5 py-2 rounded-xl bg-[#E76F51] hover:bg-[#D45E41] text-xs font-semibold text-white min-h-[36px]"
           >
             Retry View
           </button>
