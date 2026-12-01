@@ -2,21 +2,21 @@
   "name": "RESQ-AI Disaster Assessment & Response",
   "short_name": "RESQ-AI",
   "description": "Deep learning, NavIC-only positioning, Chennai CMA GIS, and 5-agent emergency response command center.",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#F7F9F7",
   "theme_color": "#245B57",
   "icons": [
     {
-      "src": "/icons/icon-192.svg",
+      "src": "./icons/icon-192.svg",
       "sizes": "192x192",
       "type": "image/svg+xml",
       "purpose": "any maskable"
     },
     {
-      "src": "/icons/icon-512.svg",
+      "src": "./icons/icon-512.svg",
       "sizes": "512x512",
       "type": "image/svg+xml",
       "purpose": "any maskable"

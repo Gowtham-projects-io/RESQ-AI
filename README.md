@@ -44,7 +44,12 @@ npm run dev      # Development server at http://localhost:5173
 npm run build    # Production PWA build with Service Worker
 ```
 
-### 4. Run Automated Tests
+### 4. GitHub Pages Deployment (Frontend PWA)
+This repository includes `.github/workflows/deploy-pages.yml` to build and deploy `frontend/dist` to GitHub Pages automatically on push to `main`.
+- In GitHub **Settings → Pages**, set **Source** to **GitHub Actions**.
+- Because GitHub Pages serves static frontend assets only, open **Settings** inside the deployed web app to point **FastAPI Backend Endpoint** to your running Python backend (e.g., `http://127.0.0.1:8000` locally or an HTTPS backend host) for YOLO11n inference, NavIC telemetry, and LangGraph agent execution.
+
+### 5. Run Automated Tests
 ```bash
 pytest -v tests/
 ```

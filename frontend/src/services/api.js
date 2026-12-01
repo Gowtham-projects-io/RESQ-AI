@@ -1,9 +1,30 @@
 import axios from "axios";
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || "";
+const API_STORAGE_KEY = "resq_ai_api_base";
+
+export function getApiBaseUrl() {
+  try {
+    const saved = localStorage.getItem(API_STORAGE_KEY);
+    if (saved) return saved.replace(/\/+$/, "");
+  } catch {
+    // ignore storage access issues
+  }
+  return (import.meta.env.VITE_API_BASE_URL || "").replace(/\/+$/, "");
+}
+
+export function setApiBaseUrl(url) {
+  const clean = String(url || "").trim().replace(/\/+$/, "");
+  try {
+    if (clean) localStorage.setItem(API_STORAGE_KEY, clean);
+    else localStorage.removeItem(API_STORAGE_KEY);
+  } catch {
+    // ignore
+  }
+  apiClient.defaults.baseURL = clean;
+}
 
 export const apiClient = axios.create({
-  baseURL: API_BASE,
+  baseURL: getApiBaseUrl(),
   timeout: 120000,
 });
 
@@ -67,6 +88,6 @@ export const resqApi = {
     apiClient.post("/api/demo/prepare-sample", null, { params: { zone_name: zoneName } }).then((r) => r.data),
   evaluateModel: (payload) => apiClient.post("/api/evaluate", payload).then((r) => r.data),
 
-  exportGeojsonUrl: (zone) => `${API_BASE}/api/reports/geojson${zone ? `?zone=${encodeURIComponent(zone)}` : ""}`,
-  exportCsvUrl: (zone) => `${API_BASE}/api/reports/csv${zone ? `?zone=${encodeURIComponent(zone)}` : ""}`,
+  exportGeojsonUrl: (zone) => `${getApiBaseUrl()}/api/reports/geojson${zone ? `?zone=${encodeURIComponent(zone)}` : ""}`,
+  exportCsvUrl: (zone) => `${getApiBaseUrl()}/api/reports/csv${zone ? `?zone=${encodeURIComponent(zone)}` : ""}`,
 };
