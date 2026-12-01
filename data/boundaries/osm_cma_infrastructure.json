@@ -1,0 +1,4356 @@
+{
+  "source": "OpenStreetMap contributors via Overpass API",
+  "bbox_south_west_north_east": "12.45,79.55,13.55,80.35",
+  "disclaimer": "Geographic reference only. Not a positioning source; operational capacity/availability is unverified unless explicitly updated.",
+  "hospitals": [
+    {
+      "osm_id": "node/248420920",
+      "name": "Kalaignar Karunanidhi Nagar",
+      "latitude": 13.038649,
+      "longitude": 80.205216,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/248560797",
+      "name": "Kasimedu",
+      "latitude": 13.122775,
+      "longitude": 80.296058,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/258978416",
+      "name": "Amrit Hospital",
+      "latitude": 13.092201,
+      "longitude": 80.279291,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/258978417",
+      "name": "Vikram Hospital",
+      "latitude": 13.098501,
+      "longitude": 80.279618,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/262452334",
+      "name": "City Tower Hospitals",
+      "latitude": 13.08438,
+      "longitude": 80.216086,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/289486820",
+      "name": "Apollo Hospitals, Tondiarpet",
+      "latitude": 13.128937,
+      "longitude": 80.290562,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/295544111",
+      "name": "K.H.M. Hospital",
+      "latitude": 13.084499,
+      "longitude": 80.213059,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/295552091",
+      "name": "Sundaram Medical Foundation",
+      "latitude": 13.08217,
+      "longitude": 80.206982,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/295552092",
+      "name": "Sri Devi Speciality Hospial",
+      "latitude": 13.088798,
+      "longitude": 80.199469,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/303590777",
+      "name": "Corporation Hospital",
+      "latitude": 13.033662,
+      "longitude": 80.257247,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/308811614",
+      "name": "Hindu Mission Health Services, Kanchipuram",
+      "latitude": 12.978768,
+      "longitude": 80.184647,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/310015097",
+      "name": "Military Hospital",
+      "latitude": 13.019462,
+      "longitude": 80.197295,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/310504820",
+      "name": "Tamil Nadu Government Dental College & Hospital, Chennai",
+      "latitude": 13.084889,
+      "longitude": 80.282648,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/310732936",
+      "name": "Kilpauk Medical College",
+      "latitude": 13.078598,
+      "longitude": 80.243337,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/310909754",
+      "name": "Hariharan Hospital",
+      "latitude": 12.984715,
+      "longitude": 80.190591,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/310910945",
+      "name": "BM Hospital",
+      "latitude": 12.988762,
+      "longitude": 80.190412,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/311429396",
+      "name": "K.F. Hospital",
+      "latitude": 12.973463,
+      "longitude": 80.18414,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/312000326",
+      "name": "Cancer Institute",
+      "latitude": 13.006134,
+      "longitude": 80.239884,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/313027868",
+      "name": "Sri Ramachandra Medical Centre and Hospital",
+      "latitude": 13.038098,
+      "longitude": 80.142805,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/320275820",
+      "name": "Govt Maternity Hospital",
+      "latitude": 13.0721,
+      "longitude": 80.258987,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/320275824",
+      "name": "Institute of Child Health",
+      "latitude": 13.07355,
+      "longitude": 80.257025,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/320275839",
+      "name": "Institute of Obstetrics and Gynaecology dd",
+      "latitude": 13.073543,
+      "longitude": 80.259146,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/353073527",
+      "name": "DAE Hospital",
+      "latitude": 12.503732,
+      "longitude": 80.159635,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/364650995",
+      "name": "MIOT International",
+      "latitude": 13.021181,
+      "longitude": 80.185841,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/367795605",
+      "name": "St. Thomas Hospital",
+      "latitude": 13.012273,
+      "longitude": 80.196428,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/368307280",
+      "name": "Govt Primary Health Centre",
+      "latitude": 12.527453,
+      "longitude": 80.163138,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/375668400",
+      "name": "Venkataeswara Hospitals",
+      "latitude": 13.029362,
+      "longitude": 80.244092,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/442508332",
+      "name": "Sarswathi Hospital",
+      "latitude": 12.965385,
+      "longitude": 80.206773,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/459635161",
+      "name": "Apollo Clinic & Pharmacy",
+      "latitude": 13.05244,
+      "longitude": 80.204166,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/459648701",
+      "name": "Vijaya Heart Centre",
+      "latitude": 13.048382,
+      "longitude": 80.207014,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/540658116",
+      "name": "B.M.Orthopaedic Hospital",
+      "latitude": 13.11811,
+      "longitude": 80.149941,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/591555028",
+      "name": "skandan nursing home",
+      "latitude": 12.944794,
+      "longitude": 80.14056,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/595706154",
+      "name": "Vasan Eye Care Hospital, Vadapalani",
+      "latitude": 13.049532,
+      "longitude": 80.211027,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/597590621",
+      "name": "JJ Hospital",
+      "latitude": 13.057129,
+      "longitude": 80.194214,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/941471945",
+      "name": "Appasamy Hospital",
+      "latitude": 13.075045,
+      "longitude": 80.21512,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/941611681",
+      "name": "Appasamy Hospital",
+      "latitude": 13.073239,
+      "longitude": 80.214883,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/941621037",
+      "name": "Appolo Clinic",
+      "latitude": 13.089207,
+      "longitude": 80.217887,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/983957837",
+      "name": "Sankara Eye Hospital, Kanchipuram",
+      "latitude": 12.965059,
+      "longitude": 80.128212,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1015571498",
+      "name": "Srm Speciality Hospital",
+      "latitude": 13.033133,
+      "longitude": 80.181086,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1015571601",
+      "name": "SRM Dental Hospital",
+      "latitude": 13.032129,
+      "longitude": 80.18012,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1127285905",
+      "name": "Aakash Fertility Centre & Hospital",
+      "latitude": 13.05546,
+      "longitude": 80.211837,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1152858038",
+      "name": "Rajan Eye Care Hospital",
+      "latitude": 13.050833,
+      "longitude": 80.243442,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1238733084",
+      "name": "Dr. Nathaji Nursing Home",
+      "latitude": 12.8303,
+      "longitude": 79.70319,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1315895438",
+      "name": "sree dhanalakshmi family clinic",
+      "latitude": 13.058305,
+      "longitude": 80.211745,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1446415367",
+      "name": "Bhadra Homeo",
+      "latitude": 12.966388,
+      "longitude": 80.247472,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1470793341",
+      "name": "Balasubramaniam Vengudi Hospital",
+      "latitude": 12.83071,
+      "longitude": 79.703597,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1472969165",
+      "name": "Amma Hospital",
+      "latitude": 13.062605,
+      "longitude": 80.230521,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1474055555",
+      "name": "Right Hospitals",
+      "latitude": 13.078795,
+      "longitude": 80.240573,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1560720462",
+      "name": "Vasan Eye Care Hospital",
+      "latitude": 13.001531,
+      "longitude": 80.255254,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1621246558",
+      "name": "Ashwini Eye Care",
+      "latitude": 13.118708,
+      "longitude": 80.157242,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1789987574",
+      "name": "Prime Care Nursing Home",
+      "latitude": 12.979919,
+      "longitude": 80.204492,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1833926660",
+      "name": "ACS Medical College And Hospital",
+      "latitude": 13.057521,
+      "longitude": 80.127824,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1840033463",
+      "name": "Shri Sathya Sai Medical College & Research Institute",
+      "latitude": 12.741556,
+      "longitude": 80.132847,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1948616260",
+      "name": "Apollo Free Emergency Clinic",
+      "latitude": 13.067723,
+      "longitude": 80.205005,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1955943159",
+      "name": "Agarwal Hospital",
+      "latitude": 13.038566,
+      "longitude": 80.216584,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1957903721",
+      "name": "Senthil Nursing Home",
+      "latitude": 13.084967,
+      "longitude": 80.200475,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1957904106",
+      "name": "I K Hospital",
+      "latitude": 13.086867,
+      "longitude": 80.199166,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1979247767",
+      "name": "B.P. Jain Hospital (Sri Sankara Health Centre)",
+      "latitude": 12.973064,
+      "longitude": 80.133966,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/1993266486",
+      "name": "Ortho clinic",
+      "latitude": 12.980046,
+      "longitude": 80.228659,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2072479943",
+      "name": "JK Hospital",
+      "latitude": 13.035856,
+      "longitude": 80.16449,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2120763195",
+      "name": "SP Hospital",
+      "latitude": 12.993364,
+      "longitude": 80.200913,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2124734395",
+      "name": "Fourtts India Laboratories",
+      "latitude": 12.932168,
+      "longitude": 80.233739,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2125931950",
+      "name": "Chettinadu Hospital & Research Institute",
+      "latitude": 12.796084,
+      "longitude": 80.215523,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2126461371",
+      "name": "Rotary Central Margaret Sidney Hospital",
+      "latitude": 12.983796,
+      "longitude": 80.193211,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2145405955",
+      "name": "Sri Chakra Hospital",
+      "latitude": 12.978652,
+      "longitude": 80.185028,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2210056220",
+      "name": "Rajan Hospital",
+      "latitude": 12.89285,
+      "longitude": 80.183598,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2253361647",
+      "name": "Dr. Janardhanan Multispeciality Dental Clinic",
+      "latitude": 12.984259,
+      "longitude": 80.188608,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2296731456",
+      "name": "Dr Venugopals' Sundaram Clini",
+      "latitude": 13.076782,
+      "longitude": 80.268345,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2296731781",
+      "name": "Dr Kabir's Clinic",
+      "latitude": 13.076873,
+      "longitude": 80.267838,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2296732187",
+      "name": "Dr Sridhars'Clinic",
+      "latitude": 13.076434,
+      "longitude": 80.267243,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2334799039",
+      "name": "Suradeep Hospital",
+      "latitude": 12.61782,
+      "longitude": 80.195016,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2485567524",
+      "name": "Vepery Hospital",
+      "latitude": 13.092181,
+      "longitude": 80.259441,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2517035814",
+      "name": "Vasan Eye care",
+      "latitude": 12.9658,
+      "longitude": 80.191882,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2559180846",
+      "name": "Jaws Dental Foundation",
+      "latitude": 13.092967,
+      "longitude": 80.223626,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2587530810",
+      "name": "Chennai Skin Foundation",
+      "latitude": 13.020568,
+      "longitude": 80.25947,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2607437437",
+      "name": "Venkata rathnam Hospital",
+      "latitude": 13.277294,
+      "longitude": 80.259865,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2669702938",
+      "name": "Sukrthi Nursing Home",
+      "latitude": 12.971029,
+      "longitude": 80.208296,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2794348661",
+      "name": "A.N.N Hospital",
+      "latitude": 13.040594,
+      "longitude": 80.178462,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/2966142809",
+      "name": "Appolo Speciality Hospital Vanagram",
+      "latitude": 13.070504,
+      "longitude": 80.150612,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/3082849503",
+      "name": "Karpaga Vinayaga Institute Of Medical Sciences",
+      "latitude": 12.592182,
+      "longitude": 79.91298,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/3118864398",
+      "name": "Kauvery Hospital",
+      "latitude": 13.03817,
+      "longitude": 80.257301,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/3157617785",
+      "name": "Dr Mohan's Diabetes Hospital",
+      "latitude": 12.925574,
+      "longitude": 80.128133,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/3372786283",
+      "name": "Velachery SABA Hospital",
+      "latitude": 12.986273,
+      "longitude": 80.229892,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/3664004950",
+      "name": "Chellam Hospital",
+      "latitude": 12.901295,
+      "longitude": 80.158376,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/3687711447",
+      "name": "Kaya Skin clinic",
+      "latitude": 12.976778,
+      "longitude": 80.222351,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/3702797921",
+      "name": "Madras Medical Mission Hospital - Institute of Cardio Vascular Diseases",
+      "latitude": 13.085996,
+      "longitude": 80.187059,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/3982078512",
+      "name": "Pavithra Hospital",
+      "latitude": 13.126091,
+      "longitude": 80.248841,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/4221573903",
+      "name": "JKCN Complex (Sankara Nethralaya)",
+      "latitude": 13.064256,
+      "longitude": 80.249775,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/4329387869",
+      "name": "Srinivasan Rajalakshmi Memorial Hospital",
+      "latitude": 12.973379,
+      "longitude": 80.187599,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/4486583996",
+      "name": "Chennai Medical Centre Hospital",
+      "latitude": 13.038005,
+      "longitude": 80.188969,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/4488082604",
+      "name": "SRM Institutes For Medical Science",
+      "latitude": 13.051596,
+      "longitude": 80.21143,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/4554279725",
+      "name": "Vivekanandha",
+      "latitude": 13.110898,
+      "longitude": 80.095284,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/4740298624",
+      "name": "government child health center",
+      "latitude": 12.924167,
+      "longitude": 80.127445,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/4740298625",
+      "name": "Christdas hospital",
+      "latitude": 12.922971,
+      "longitude": 80.12982,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/4748988038",
+      "name": "Arakkonam Government General Hospital",
+      "latitude": 13.084971,
+      "longitude": 79.664756,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/4749162021",
+      "name": "Velu Hospital, Arakkonam",
+      "latitude": 13.08485,
+      "longitude": 79.667923,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/4749162022",
+      "name": "Kumaran Hospital, Arakkonam",
+      "latitude": 13.086829,
+      "longitude": 79.664074,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/4764302980",
+      "name": "HEALTH",
+      "latitude": 13.0136,
+      "longitude": 80.239536,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/4813324323",
+      "name": "GURU EYE HOSPITAL",
+      "latitude": 13.113302,
+      "longitude": 80.290525,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/4911075821",
+      "name": "Lakshya fertility hospital",
+      "latitude": 12.926122,
+      "longitude": 80.126519,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5087493136",
+      "name": "Sugam homeopathic hospital",
+      "latitude": 12.923099,
+      "longitude": 80.130824,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5087493227",
+      "name": "Dr. KK eye care center",
+      "latitude": 12.922066,
+      "longitude": 80.138133,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5087493324",
+      "name": "Be Well Hospital",
+      "latitude": 12.92201,
+      "longitude": 80.141779,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5090924224",
+      "name": "Chellam Super Speciality Center",
+      "latitude": 12.923785,
+      "longitude": 80.158953,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5090926024",
+      "name": "New Life Hospital",
+      "latitude": 12.922517,
+      "longitude": 80.152236,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5225824334",
+      "name": "Sri Ramachandra Hospital",
+      "latitude": 13.085276,
+      "longitude": 80.067487,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5227833113",
+      "name": "Grace Hospital",
+      "latitude": 13.123283,
+      "longitude": 80.059183,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5227836679",
+      "name": "Abirami Nursing Home",
+      "latitude": 13.12177,
+      "longitude": 80.063422,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5229996823",
+      "name": "Gov Sub Urban Health Center",
+      "latitude": 13.115569,
+      "longitude": 80.063256,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5258976324",
+      "name": "Government Health Center",
+      "latitude": 12.885562,
+      "longitude": 80.151595,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5259008321",
+      "name": "Annai Therasa Hospital",
+      "latitude": 12.891741,
+      "longitude": 80.141261,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5259088422",
+      "name": "Government Veterinary Hospital",
+      "latitude": 12.885516,
+      "longitude": 80.152282,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5259129922",
+      "name": "Sindhu hospital",
+      "latitude": 12.920747,
+      "longitude": 80.14379,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5259141323",
+      "name": "Bedhesda hospital",
+      "latitude": 12.920113,
+      "longitude": 80.144379,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5263563022",
+      "name": "J.M Hoapital",
+      "latitude": 13.113136,
+      "longitude": 80.242937,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5300479525",
+      "name": "Government hospital",
+      "latitude": 12.793971,
+      "longitude": 79.817572,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5301532722",
+      "name": "Narbavi hospital",
+      "latitude": 12.840341,
+      "longitude": 79.695076,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5301542621",
+      "name": "Kottakal arya vaidhya sala aurvedic hospital",
+      "latitude": 12.838536,
+      "longitude": 79.698463,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5302848021",
+      "name": "Government urban primary health center",
+      "latitude": 12.833888,
+      "longitude": 79.685199,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5302898127",
+      "name": "Medi care hispital",
+      "latitude": 12.828308,
+      "longitude": 79.703804,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5302938624",
+      "name": "Kottakkal Arya Vaidhyasala",
+      "latitude": 12.920372,
+      "longitude": 80.144391,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5321368440",
+      "name": "Marhura hospital",
+      "latitude": 12.836928,
+      "longitude": 80.227573,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5336542921",
+      "name": "The Cresent Hospital",
+      "latitude": 13.052724,
+      "longitude": 80.272734,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5367950021",
+      "name": "Biocosmo Healthcare",
+      "latitude": 13.059033,
+      "longitude": 80.237533,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5492573024",
+      "name": "VSR Hospital",
+      "latitude": 13.079968,
+      "longitude": 80.180559,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5492577281",
+      "name": "New Life Family Hospitals",
+      "latitude": 13.080048,
+      "longitude": 80.180498,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5500158687",
+      "name": "Vijaya Group of Hospital",
+      "latitude": 13.049739,
+      "longitude": 80.208322,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5547728024",
+      "name": "\u0bb9\u0bbf\u0baa\u0bbe \u0b9a\u0bbf\u0bb1\u0baa\u0bcd\u0baa\u0bc1 \u0bae\u0bb0\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0bb5\u0bae\u0ba9\u0bc8",
+      "latitude": 13.061521,
+      "longitude": 80.275747,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5570522545",
+      "name": "ARK Hospital",
+      "latitude": 12.9857,
+      "longitude": 80.229354,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5631872266",
+      "name": "Annamalai Hospital",
+      "latitude": 13.031147,
+      "longitude": 80.222898,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5631872277",
+      "name": "Ezhil Hospital",
+      "latitude": 13.031954,
+      "longitude": 80.220791,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5792664046",
+      "name": "Qure Ortho Clinic, Physiotherapy, X Ray & Pharmacy",
+      "latitude": 12.9794,
+      "longitude": 80.204366,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/5892971290",
+      "name": "Point B",
+      "latitude": 13.025836,
+      "longitude": 80.039844,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6138546488",
+      "name": "Dr.Agarwal's Eye Hospital Ltd, Tambaram",
+      "latitude": 12.929761,
+      "longitude": 80.120048,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6185882385",
+      "name": "Nivas Skin Clinic",
+      "latitude": 13.028966,
+      "longitude": 80.208595,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6781942690",
+      "name": "C.S.I. Hospital",
+      "latitude": 13.319173,
+      "longitude": 79.590083,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6886285320",
+      "name": "Apollo Cancer Centres",
+      "latitude": 13.033751,
+      "longitude": 80.2451,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914280086",
+      "name": "Raju Hospitals",
+      "latitude": 13.032989,
+      "longitude": 80.230346,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914280093",
+      "name": "Rakshith Hospitals",
+      "latitude": 13.042307,
+      "longitude": 80.177473,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914764645",
+      "name": "Dr. A. L. Annamalais Ent Care Centre",
+      "latitude": 12.943962,
+      "longitude": 80.138844,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914764653",
+      "name": "Sri Kalyan Hospital",
+      "latitude": 13.006398,
+      "longitude": 80.250713,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914767985",
+      "name": "A G Chrompet Health And Maternity Centre",
+      "latitude": 12.950441,
+      "longitude": 80.143831,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914768001",
+      "name": "Sen Hospital",
+      "latitude": 13.110565,
+      "longitude": 80.241878,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914768046",
+      "name": "Billroth Hospitals",
+      "latitude": 13.075743,
+      "longitude": 80.227259,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914768062",
+      "name": "Mano Hospital",
+      "latitude": 12.922326,
+      "longitude": 80.096142,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914768063",
+      "name": "Cauvery Trust Hospital",
+      "latitude": 13.10266,
+      "longitude": 80.211294,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914768069",
+      "name": "Kedar Hospital",
+      "latitude": 13.02291,
+      "longitude": 80.167081,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914768085",
+      "name": "Srinivas Eye Hospital",
+      "latitude": 13.082973,
+      "longitude": 80.179697,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914768086",
+      "name": "Soundarapandian Bone and Joint Hospital Research Institute Pvt. Ltd.",
+      "latitude": 13.08382,
+      "longitude": 80.215641,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914768088",
+      "name": "Dr. U. Mohan Rau Memorial Hospital - Chennai",
+      "latitude": 13.079494,
+      "longitude": 80.257281,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914880538",
+      "name": "Chennai Cancer Care",
+      "latitude": 13.076294,
+      "longitude": 80.234026,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914880539",
+      "name": "Chennai Eye Care Hospital",
+      "latitude": 12.978945,
+      "longitude": 80.22463,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914880540",
+      "name": "Chennai Heart Centre",
+      "latitude": 13.091794,
+      "longitude": 80.241053,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914880546",
+      "name": "Chennai Kaliappa Hospital",
+      "latitude": 13.026849,
+      "longitude": 80.255808,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914880552",
+      "name": "Mots Hospital",
+      "latitude": 13.083361,
+      "longitude": 80.234156,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914880584",
+      "name": "Vasanthi Orthopaedic Hospital",
+      "latitude": 13.072359,
+      "longitude": 80.215764,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914896212",
+      "name": "R.K. Gynaec And Maternity Hospital",
+      "latitude": 13.078813,
+      "longitude": 80.248179,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914896214",
+      "name": "R.G. Stone Urological Research Institute",
+      "latitude": 13.024079,
+      "longitude": 80.227829,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914896215",
+      "name": "R. K. Eye Centre",
+      "latitude": 13.048591,
+      "longitude": 80.231179,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914896269",
+      "name": "Psymed Hospiyal",
+      "latitude": 13.071476,
+      "longitude": 80.2318,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914911759",
+      "name": "Vanaja Hospital",
+      "latitude": 13.199039,
+      "longitude": 80.176031,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914911764",
+      "name": "Vasanthram Hospital (P) Ltd.,",
+      "latitude": 13.043309,
+      "longitude": 80.21877,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914927087",
+      "name": "Meenakshi Medl College Hospital",
+      "latitude": 12.87251,
+      "longitude": 79.723034,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914927101",
+      "name": "Sri D.K.K. Hospital",
+      "latitude": 12.833967,
+      "longitude": 79.704051,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914927162",
+      "name": "Vadapalani Multispeciality Hospital",
+      "latitude": 13.051656,
+      "longitude": 80.213315,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6914937617",
+      "name": "Sri Ramachandra Hospital",
+      "latitude": 13.037871,
+      "longitude": 80.140202,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6915117046",
+      "name": "M N Eye Hospital Private Limited, Tondiarpet",
+      "latitude": 13.123231,
+      "longitude": 80.287653,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6915134068",
+      "name": "Doctor Rexs Hospitals",
+      "latitude": 13.083881,
+      "longitude": 80.250239,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6915201226",
+      "name": "Helios Hospital Pvt Ltd",
+      "latitude": 12.985588,
+      "longitude": 80.218914,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6915218991",
+      "name": "Deepam Muthu Hospital",
+      "latitude": 13.099585,
+      "longitude": 80.26053,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6915219120",
+      "name": "LK Hospitals",
+      "latitude": 12.970135,
+      "longitude": 80.148008,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6915231638",
+      "name": "Devibala Maternity",
+      "latitude": 12.971439,
+      "longitude": 80.137815,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6915413133",
+      "name": "S K Nursing Home Pvt Ltd",
+      "latitude": 12.928932,
+      "longitude": 80.117086,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6915463333",
+      "name": "Malligai Hospital",
+      "latitude": 13.123876,
+      "longitude": 80.289975,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6915520031",
+      "name": "D.R.R. Eye Hospital",
+      "latitude": 13.045906,
+      "longitude": 80.113604,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6915563707",
+      "name": "Deepam Hospital",
+      "latitude": 12.92941,
+      "longitude": 80.117438,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6915836812",
+      "name": "Huma Specialists Hospital and Research Centre Pvt Ltd",
+      "latitude": 13.028265,
+      "longitude": 80.235353,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6916036803",
+      "name": "Divya Hospital",
+      "latitude": 12.964439,
+      "longitude": 80.187601,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6916079972",
+      "name": "Adi Bhagavatpada Cardiac and Dialysis Hospital",
+      "latitude": 12.839616,
+      "longitude": 79.703551,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6916178396",
+      "name": "Noor`S Hospital",
+      "latitude": 13.141844,
+      "longitude": 80.248505,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6916205172",
+      "name": "Vasan Eye Care Hospital, Perambur",
+      "latitude": 13.117789,
+      "longitude": 80.22871,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926045326",
+      "name": "Sri Sai Krs Hospital",
+      "latitude": 13.037976,
+      "longitude": 80.216298,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926049936",
+      "name": "Grace Medical Centre",
+      "latitude": 13.119716,
+      "longitude": 79.913233,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926049961",
+      "name": "Gowri Nursing Home, Kanchipuram",
+      "latitude": 12.977971,
+      "longitude": 80.188392,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926055599",
+      "name": "Christudas Orthopaedic Speciality Hospital",
+      "latitude": 12.921414,
+      "longitude": 80.127482,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926055600",
+      "name": "Satish Eye Hospital",
+      "latitude": 13.081396,
+      "longitude": 80.246997,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926055920",
+      "name": "A.K. Hospital, Chennai",
+      "latitude": 13.074144,
+      "longitude": 80.220515,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926055921",
+      "name": "Gajanan Hospitals Pvt Ltd",
+      "latitude": 12.92644,
+      "longitude": 80.111771,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926055922",
+      "name": "Ammayi Eye Hospital",
+      "latitude": 13.033193,
+      "longitude": 80.215904,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926055923",
+      "name": "K.M. Speciality Hospital",
+      "latitude": 13.037967,
+      "longitude": 80.201352,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926060954",
+      "name": "Subha Hospital",
+      "latitude": 13.111387,
+      "longitude": 80.292349,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926082101",
+      "name": "I Care Eye Care Eye Institute",
+      "latitude": 12.943659,
+      "longitude": 80.143779,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926107781",
+      "name": "Radhatri Nethralaya",
+      "latitude": 13.033928,
+      "longitude": 80.239497,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926113511",
+      "name": "Sayee Hospitals",
+      "latitude": 12.888172,
+      "longitude": 80.025936,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926118208",
+      "name": "S M Hospital, Chennai",
+      "latitude": 13.040097,
+      "longitude": 80.204421,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926173267",
+      "name": "Cu Shah Sankara Netralaya",
+      "latitude": 13.001269,
+      "longitude": 80.200128,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926280322",
+      "name": "Aashiana Hospital",
+      "latitude": 13.092404,
+      "longitude": 80.209018,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926411928",
+      "name": "Ayesha Hospital, Kilpauk",
+      "latitude": 13.084701,
+      "longitude": 80.249805,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926437405",
+      "name": "Frontline Eye Hospital",
+      "latitude": 13.032353,
+      "longitude": 80.251721,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926437416",
+      "name": "Fousiya Hospital",
+      "latitude": 13.047772,
+      "longitude": 80.274447,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926437428",
+      "name": "Hande Hospital",
+      "latitude": 13.076465,
+      "longitude": 80.227459,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926437454",
+      "name": "Dr Gurusekaran Hospital Pvt Ltd",
+      "latitude": 13.037492,
+      "longitude": 80.238114,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926437476",
+      "name": "Grace Multipeciality Hospital",
+      "latitude": 12.956977,
+      "longitude": 80.186756,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926494055",
+      "name": "G. R. Hospital & Fertility Centre",
+      "latitude": 12.995298,
+      "longitude": 80.206896,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926494067",
+      "name": "G K M Hospital Pvt Ltd",
+      "latitude": 13.089992,
+      "longitude": 80.25852,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926808792",
+      "name": "Starlight Hospitals Pvt Ltd",
+      "latitude": 12.986453,
+      "longitude": 80.260158,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926953017",
+      "name": "Kaliappa Renal Center",
+      "latitude": 13.027462,
+      "longitude": 80.256648,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6926953024",
+      "name": "K P Childrens Hospital And Neuro Centre",
+      "latitude": 12.991118,
+      "longitude": 80.198674,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6927054448",
+      "name": "Mangalam Hospital, Tiruvallur",
+      "latitude": 13.050709,
+      "longitude": 80.096002,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6927267098",
+      "name": "Ayur Kshetra ( A Unit Of Institute Of Ayurvedic Research Pvt Ltd)",
+      "latitude": 13.076081,
+      "longitude": 80.210743,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6927292449",
+      "name": "Krishna Eye And Ent Hospitals",
+      "latitude": 13.034398,
+      "longitude": 80.233976,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6927308315",
+      "name": "Vishnu Eye Clinic and Laser Foundation",
+      "latitude": 13.084289,
+      "longitude": 80.223061,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6927359623",
+      "name": "Kanaga Hospital",
+      "latitude": 13.009988,
+      "longitude": 80.122329,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6927380447",
+      "name": "Santhigiri Ayurveda and Siddha Hospital, Chennai",
+      "latitude": 13.047687,
+      "longitude": 80.264657,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6927647007",
+      "name": "Vijaya Heart Foundation - Vijaya Hospital",
+      "latitude": 13.054729,
+      "longitude": 80.211046,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6927769046",
+      "name": "Santosh Hospital Pvt Ltd",
+      "latitude": 12.995229,
+      "longitude": 80.26919,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928030150",
+      "name": "Dr. Agarwal's Eye Hospital",
+      "latitude": 13.116223,
+      "longitude": 80.096725,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928042666",
+      "name": "Dr.Agarwal's Eye Hospital Ltd., Anna Nagar",
+      "latitude": 13.084741,
+      "longitude": 80.221968,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928094720",
+      "name": "Athipathi Hospital and Research Centre",
+      "latitude": 12.976271,
+      "longitude": 80.2222,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928167787",
+      "name": "Girishwari Hospital Pvt Ltd",
+      "latitude": 13.034979,
+      "longitude": 80.251914,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928327073",
+      "name": "Sri Kumaran Multi Speciality Hospital",
+      "latitude": 13.115289,
+      "longitude": 80.292361,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928330765",
+      "name": "Sri Kumaran Hospital",
+      "latitude": 12.927847,
+      "longitude": 80.111862,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928330859",
+      "name": "Dr. Arvind Vision Care",
+      "latitude": 13.084012,
+      "longitude": 80.169181,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928384708",
+      "name": "Dr. K Ravi Eye Care",
+      "latitude": 13.040701,
+      "longitude": 80.261802,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928444701",
+      "name": "SKS Hospital, Chennai",
+      "latitude": 13.089699,
+      "longitude": 80.187742,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928481484",
+      "name": "Dr. K.K. Surgical and Paediatric Centre Pvt Ltd",
+      "latitude": 12.922037,
+      "longitude": 80.138244,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928727073",
+      "name": "Madras Ent Research Foundation",
+      "latitude": 13.026869,
+      "longitude": 80.254144,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928752799",
+      "name": "Dr. Mohans Mv Diabetes Specialities Centre - Chennai",
+      "latitude": 13.054195,
+      "longitude": 80.257671,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928779096",
+      "name": "Chettinad Super Speciality Hospital",
+      "latitude": 12.910941,
+      "longitude": 80.228211,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928800365",
+      "name": "Dr.Bhats Eye Hospital",
+      "latitude": 13.11852,
+      "longitude": 80.152313,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928878284",
+      "name": "Lifeline Rigid Hospital",
+      "latitude": 13.07802,
+      "longitude": 80.233699,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928899364",
+      "name": "Dr. Seshiah Diabetes Research Institute and Dr. Balaji Diabetes Care Centre",
+      "latitude": 13.074859,
+      "longitude": 80.229984,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928920472",
+      "name": "Dr.Kamakshi Memorial Hospital",
+      "latitude": 13.002219,
+      "longitude": 80.252087,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928920473",
+      "name": "Dr.Duraiswami Eye Hospital",
+      "latitude": 13.034051,
+      "longitude": 80.227937,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928936148",
+      "name": "Dr.Agarwals Eye Hospital",
+      "latitude": 12.983268,
+      "longitude": 80.217608,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928936149",
+      "name": "Dr.Agarwal's Eye Hospital Ltd, Nanganallur",
+      "latitude": 12.982784,
+      "longitude": 80.189166,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": "private",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6928936160",
+      "name": "Dr. Udhaya Rajas Dental Centre",
+      "latitude": 13.046549,
+      "longitude": 80.24229,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6929229178",
+      "name": "National Institute Of Siddha Department Of Ayush",
+      "latitude": 12.939326,
+      "longitude": 80.127977,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6929250392",
+      "name": "Dhanvantari Eye Care",
+      "latitude": 13.097328,
+      "longitude": 80.194219,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6929255218",
+      "name": "Sri Bala Nursing Home",
+      "latitude": 13.118312,
+      "longitude": 80.231805,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6929257550",
+      "name": "Anand Hospital, Chennai",
+      "latitude": 13.163835,
+      "longitude": 80.258166,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6929259906",
+      "name": "Lakshmi Hospital",
+      "latitude": 13.031489,
+      "longitude": 80.221869,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6929266356",
+      "name": "\u0ba8\u0ba8\u0bcd\u0ba4\u0bbf\u0ba9\u0bbf \u0bae\u0bb0\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0bb5\u0bae\u0ba9\u0bc8",
+      "latitude": 12.932796,
+      "longitude": 80.231548,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6929359056",
+      "name": "B.M. Silver Jubilee Multi Speciality Hospital",
+      "latitude": 12.964686,
+      "longitude": 80.152229,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6929359057",
+      "name": "Bharathirajaa Hospital and Research centre",
+      "latitude": 13.048098,
+      "longitude": 80.245015,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6929359063",
+      "name": "Beent Hospital",
+      "latitude": 12.688229,
+      "longitude": 79.978961,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6929359073",
+      "name": "Bethany Health Care Centre",
+      "latitude": 13.069981,
+      "longitude": 80.244414,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6929359074",
+      "name": "Bethesda Hospital and Child Care Centre",
+      "latitude": 12.92178,
+      "longitude": 80.1451,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6929359084",
+      "name": "Bhagwan Mahaveer Eye Hospital",
+      "latitude": 13.110508,
+      "longitude": 80.29172,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/6929372896",
+      "name": "Bharath Hospital",
+      "latitude": 12.982328,
+      "longitude": 80.193783,
+      "source": "OpenStreetMap Overpass API",
+      "category": "hospital",
+      "operator_type": null,
+      "availability_verified": false
+    }
+  ],
+  "shelters": [
+    {
+      "osm_id": "node/8669165842",
+      "name": "Shelter Home for Urban Homeless",
+      "latitude": 12.958613,
+      "longitude": 80.187272,
+      "source": "OpenStreetMap Overpass API",
+      "category": "shelter",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/12458756396",
+      "name": "Housing Board",
+      "latitude": 13.190111,
+      "longitude": 80.313168,
+      "source": "OpenStreetMap Overpass API",
+      "category": "shelter",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/12458759001",
+      "name": "Asbestos Sheet Houses",
+      "latitude": 13.193809,
+      "longitude": 80.313919,
+      "source": "OpenStreetMap Overpass API",
+      "category": "shelter",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/12458790374",
+      "name": "\u0baa\u0bc6\u0ba3\u0bcd\u0b95\u0bb3\u0bcd \u0ba4\u0b99\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0bb5\u0bbf\u0b9f\u0bc1\u0ba4\u0bbf, \u0bb0\u0bc6\u0b95\u0bcd\u0b95\u0bcb\u0baa\u0bbe\u0ba4\u0bcd \u200c\u0b95\u0bb2\u0bcd\u0bb5 \u0b85\u0bb1\u0b95\u0bcd\u0b95\u0b9f\u0bcd\u0b9f\u0bb3\u0bc8 \u0bbf",
+      "latitude": 13.178482,
+      "longitude": 80.308474,
+      "source": "OpenStreetMap Overpass API",
+      "category": "shelter",
+      "availability_verified": false
+    },
+    {
+      "osm_id": "node/13955966301",
+      "name": "\u0b95\u0bb0\u0bc1\u0ba3\u0bc8 \u0b87\u0bb2\u0bcd\u0bb2\u0bae\u0bcd",
+      "latitude": 13.015508,
+      "longitude": 80.227288,
+      "source": "OpenStreetMap Overpass API",
+      "category": "shelter",
+      "availability_verified": false
+    }
+  ],
+  "bridges": [
+    {
+      "osm_id": "way/23030841",
+      "name": "Harris Bridge",
+      "latitude": 13.068438,
+      "longitude": 80.268955,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/23092109",
+      "name": "MIT Flyover",
+      "latitude": 12.947033,
+      "longitude": 80.136893,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/23092112",
+      "name": "MIT Flyover Ramp",
+      "latitude": 12.945816,
+      "longitude": 80.136146,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/23092115",
+      "name": "MIT Flyover Ramp",
+      "latitude": 12.94825,
+      "longitude": 80.137565,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk_link"
+    },
+    {
+      "osm_id": "way/23110060",
+      "name": "Adyar Flyover",
+      "latitude": 13.006026,
+      "longitude": 80.257529,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/23110065",
+      "name": "Thiru Vi Ka Bridge",
+      "latitude": 13.013178,
+      "longitude": 80.259239,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/23110071",
+      "name": "Thiru Vi Ka Bridge",
+      "latitude": 13.013183,
+      "longitude": 80.259113,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/23186335",
+      "name": "Kodambakkam Railway Flyover",
+      "latitude": 13.053993,
+      "longitude": 80.23115,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/23465517",
+      "name": "Ebrahim Shahib street",
+      "latitude": 13.102419,
+      "longitude": 80.294627,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/23641748",
+      "name": "Kathipara Interchange Ramp",
+      "latitude": 13.008184,
+      "longitude": 80.204272,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary_link"
+    },
+    {
+      "osm_id": "way/23641764",
+      "name": "Guindy Bridge",
+      "latitude": 13.010131,
+      "longitude": 80.215235,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/23647177",
+      "name": "Maraimalai Adigal Bridge",
+      "latitude": 13.017729,
+      "longitude": 80.224835,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/23885100",
+      "name": "Stanley Viaduct",
+      "latitude": 13.079305,
+      "longitude": 80.275729,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/24888589",
+      "name": "Napier Bridge",
+      "latitude": 13.068753,
+      "longitude": 80.284529,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/25395088",
+      "name": "Periyapalayam High Road Flyover",
+      "latitude": 13.123375,
+      "longitude": 80.030994,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/25571962",
+      "name": "Madhavaram Flyover",
+      "latitude": 13.144232,
+      "longitude": 80.219965,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/25851510",
+      "name": "Ennore High Road",
+      "latitude": 13.156636,
+      "longitude": 80.294668,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/26483334",
+      "name": "Kathivakkam High Road",
+      "latitude": 13.117189,
+      "longitude": 80.276082,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/26800452",
+      "name": "Pattaravakkam Bridge",
+      "latitude": 13.116901,
+      "longitude": 80.164444,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/27480304",
+      "name": "Velachery MRTS Bridge",
+      "latitude": 12.967652,
+      "longitude": 80.217577,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/27503357",
+      "name": "Anna Flyover",
+      "latitude": 13.052443,
+      "longitude": 80.251373,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/27584816",
+      "name": "Music Academy Flyover",
+      "latitude": 13.045378,
+      "longitude": 80.259971,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/27769230",
+      "name": "Kathipara Interchange Flyover",
+      "latitude": 13.007495,
+      "longitude": 80.204417,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/27769329",
+      "name": "Airport Flyover",
+      "latitude": 12.980725,
+      "longitude": 80.164993,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/27954897",
+      "name": "Adyar Flyover",
+      "latitude": 13.008663,
+      "longitude": 80.258484,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28067234",
+      "name": "Kathipara Interchange Flyover Ramp",
+      "latitude": 13.007904,
+      "longitude": 80.204356,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary_link"
+    },
+    {
+      "osm_id": "way/28067239",
+      "name": "Kathipara Interchange Flyover Ramp",
+      "latitude": 13.007713,
+      "longitude": 80.205541,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary_link"
+    },
+    {
+      "osm_id": "way/28067351",
+      "name": "Maraimalai Adigal Bridge",
+      "latitude": 13.017779,
+      "longitude": 80.224953,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28067365",
+      "name": "Guindy Bridge",
+      "latitude": 13.010271,
+      "longitude": 80.215325,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28071809",
+      "name": "Kathipara Interchange Flyover",
+      "latitude": 13.008012,
+      "longitude": 80.204278,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28076640",
+      "name": "Sathyam Flyover",
+      "latitude": 13.054425,
+      "longitude": 80.25799,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/28076798",
+      "name": "Royapettah Flyover",
+      "latitude": 13.053873,
+      "longitude": 80.264113,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/28077971",
+      "name": "Kathipara Interchange Ramp",
+      "latitude": 13.006973,
+      "longitude": 80.202888,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary_link"
+    },
+    {
+      "osm_id": "way/28077972",
+      "name": "Kathipara Interchange Ramp",
+      "latitude": 13.007123,
+      "longitude": 80.204117,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary_link"
+    },
+    {
+      "osm_id": "way/28078045",
+      "name": "Kathipara Interchange Flyover",
+      "latitude": 13.006104,
+      "longitude": 80.202605,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28078046",
+      "name": "Kathipara Interchange Flyover",
+      "latitude": 13.005869,
+      "longitude": 80.202295,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28123654",
+      "name": "East Coast Road (Thiruvanmiyur - Mahabalipuram - Marakkanam - Pondicherry Road)",
+      "latitude": 12.804086,
+      "longitude": 80.242536,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28124526",
+      "name": "Grand Southern Trunk Road",
+      "latitude": 12.911843,
+      "longitude": 80.101573,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/28138953",
+      "name": "Periyar Bridge",
+      "latitude": 13.072446,
+      "longitude": 80.275059,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28138957",
+      "name": "Periyar Bridge",
+      "latitude": 13.072361,
+      "longitude": 80.275142,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28138961",
+      "name": "Quaid-e-Milleth Bridge",
+      "latitude": 13.078691,
+      "longitude": 80.281698,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28152148",
+      "name": "Commander-In-Chief Bridge",
+      "latitude": 13.063678,
+      "longitude": 80.260543,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/28224390",
+      "name": "Padi Flyover",
+      "latitude": 13.100899,
+      "longitude": 80.194752,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28224392",
+      "name": "Padi Flyover",
+      "latitude": 13.103601,
+      "longitude": 80.194298,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28224398",
+      "name": "Padi Flyover",
+      "latitude": 13.10163,
+      "longitude": 80.192307,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28224400",
+      "name": "Padi Flyover",
+      "latitude": 13.102377,
+      "longitude": 80.195832,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28224413",
+      "name": "Padi Flyover",
+      "latitude": 13.101877,
+      "longitude": 80.194267,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28224637",
+      "name": "Padi Flyover",
+      "latitude": 13.10344,
+      "longitude": 80.194641,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28224638",
+      "name": "Padi Flyover",
+      "latitude": 13.099417,
+      "longitude": 80.195392,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28224640",
+      "name": "Padi Flyover",
+      "latitude": 13.101775,
+      "longitude": 80.192305,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28233862",
+      "name": "Gandhi Mandapam Flyover",
+      "latitude": 13.006846,
+      "longitude": 80.240607,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28295242",
+      "name": "Napier Bridge",
+      "latitude": 13.068784,
+      "longitude": 80.284396,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28345111",
+      "name": "Royapuram Harbour Bridge",
+      "latitude": 13.105136,
+      "longitude": 80.294935,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28345207",
+      "name": "Royapuram Bridge",
+      "latitude": 13.105147,
+      "longitude": 80.290961,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28345586",
+      "name": "Parthasarathy Bridge",
+      "latitude": 13.10893,
+      "longitude": 80.279625,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/28682386",
+      "name": "Koyambedu Bridge",
+      "latitude": 13.077794,
+      "longitude": 80.199004,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28682394",
+      "name": "Koyambedu Bridge",
+      "latitude": 13.077772,
+      "longitude": 80.198866,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/28927273",
+      "name": "Quaid-e-Milleth Bridge",
+      "latitude": 13.078625,
+      "longitude": 80.281763,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/29044820",
+      "name": "College Bridge",
+      "latitude": 13.067094,
+      "longitude": 80.25457,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/29044852",
+      "name": "College Bridge",
+      "latitude": 13.067155,
+      "longitude": 80.254511,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/29199343",
+      "name": "Madhavaram Flyover",
+      "latitude": 13.144238,
+      "longitude": 80.220063,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/29199344",
+      "name": "Madhavaram Flyover",
+      "latitude": 13.146697,
+      "longitude": 80.221104,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/29201136",
+      "name": "Manali High Road",
+      "latitude": 13.185795,
+      "longitude": 80.308467,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/29201139",
+      "name": "Manali High Road",
+      "latitude": 13.185866,
+      "longitude": 80.308487,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/29201962",
+      "name": "Kathivakkam Bridge",
+      "latitude": 13.202313,
+      "longitude": 80.315613,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary_link"
+    },
+    {
+      "osm_id": "way/29202114",
+      "name": "Chennai - Ennore Road",
+      "latitude": 13.203948,
+      "longitude": 80.314465,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/29349551",
+      "name": "Vaidhyanathan Bridge",
+      "latitude": 13.128244,
+      "longitude": 80.282924,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/30078058",
+      "name": "Mount - Poonamallee - Avadi Road",
+      "latitude": 13.118254,
+      "longitude": 80.09495,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/30118949",
+      "name": "MIT Flyover Ramp",
+      "latitude": 12.946008,
+      "longitude": 80.135888,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/30119047",
+      "name": "MIT Flyover Ramp",
+      "latitude": 12.948085,
+      "longitude": 80.137829,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk_link"
+    },
+    {
+      "osm_id": "way/30129000",
+      "name": "Poonamallee Flyover",
+      "latitude": 13.049337,
+      "longitude": 80.087978,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/30247201",
+      "name": "Purasaiwalkam Flyover",
+      "latitude": 13.087322,
+      "longitude": 80.259479,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/30247202",
+      "name": "Purasaiwalkam Flyover",
+      "latitude": 13.086956,
+      "longitude": 80.258747,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/30247203",
+      "name": "Purasaiwalkam Flyover",
+      "latitude": 13.08687,
+      "longitude": 80.257884,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/30598638",
+      "name": "Velachery MRTS Bridge",
+      "latitude": 12.967606,
+      "longitude": 80.217676,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/30620243",
+      "name": "Porur Bridge",
+      "latitude": 13.034353,
+      "longitude": 80.148899,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/30620257",
+      "name": "Porur Bridge",
+      "latitude": 13.03434,
+      "longitude": 80.149051,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/30747131",
+      "name": "Pallavaram Flyover",
+      "latitude": 12.959736,
+      "longitude": 80.147626,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/30751003",
+      "name": "Tambaram Flyover",
+      "latitude": 12.924045,
+      "longitude": 80.115167,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk_link"
+    },
+    {
+      "osm_id": "way/30751004",
+      "name": "Tambaram Flyover",
+      "latitude": 12.924016,
+      "longitude": 80.115426,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk_link"
+    },
+    {
+      "osm_id": "way/30751005",
+      "name": "Tambaram Flyover",
+      "latitude": 12.924404,
+      "longitude": 80.115245,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk_link"
+    },
+    {
+      "osm_id": "way/30851278",
+      "name": "EVR Periyar Salai",
+      "latitude": 13.074177,
+      "longitude": 80.222107,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/31241503",
+      "name": "Poonamallee - Kundrathur - Pallavaram Road",
+      "latitude": 12.985914,
+      "longitude": 80.120072,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/31242166",
+      "name": "Chennai Bypass Expressway",
+      "latitude": 13.011461,
+      "longitude": 80.127411,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/31242167",
+      "name": "Chennai Bypass Expressway",
+      "latitude": 13.011457,
+      "longitude": 80.127546,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/31242456",
+      "name": "Chennai Bypass Expressway",
+      "latitude": 12.971887,
+      "longitude": 80.118606,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/31242457",
+      "name": "Chennai Bypass Expressway",
+      "latitude": 12.971892,
+      "longitude": 80.118753,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/31242476",
+      "name": "Chennai Bypass Expressway",
+      "latitude": 12.967855,
+      "longitude": 80.118995,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/31242477",
+      "name": "Chennai Bypass Expressway",
+      "latitude": 12.967855,
+      "longitude": 80.118834,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/31253121",
+      "name": "Korattur \u2013 Thinnanur \u2013 Periyapalayam Road",
+      "latitude": 13.091628,
+      "longitude": 80.005938,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/31336388",
+      "name": "Padi Flyover",
+      "latitude": 13.099529,
+      "longitude": 80.195667,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/31336389",
+      "name": "Padi Flyover",
+      "latitude": 13.100813,
+      "longitude": 80.19437,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/31336414",
+      "name": "Padi Flyover",
+      "latitude": 13.102225,
+      "longitude": 80.195873,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/31958838",
+      "name": "Anna Flyover",
+      "latitude": 13.050758,
+      "longitude": 80.25003,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/31986564",
+      "name": "East Coast Road to Muttukadu Picturesque Beauty Spot Road",
+      "latitude": 12.795734,
+      "longitude": 80.245675,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/32018106",
+      "name": "Korattur \u2013 Thinnanur \u2013 Periyapalayam Road",
+      "latitude": 13.231489,
+      "longitude": 80.026719,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/32142576",
+      "name": "Munro Bridge",
+      "latitude": 13.068216,
+      "longitude": 80.242646,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/32142586",
+      "name": "Munro Bridge",
+      "latitude": 13.068237,
+      "longitude": 80.242727,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/32424222",
+      "name": "Jafferkhanpet Bridge",
+      "latitude": 13.027148,
+      "longitude": 80.207825,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/32427417",
+      "name": "Mount - Poonamallee - Avadi Road",
+      "latitude": 13.019231,
+      "longitude": 80.18621,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/32427418",
+      "name": "Mount - Poonamallee - Avadi Road",
+      "latitude": 13.019299,
+      "longitude": 80.18634,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/32427668",
+      "name": "Jafferkhanpet Bridge",
+      "latitude": 13.027109,
+      "longitude": 80.207894,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/32520573",
+      "name": "Jawaharlal Nehru Road (100 Feet Road)",
+      "latitude": 13.111856,
+      "longitude": 80.197128,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/32520600",
+      "name": "Jawaharlal Nehru Road (100 Feet Road)",
+      "latitude": 13.111846,
+      "longitude": 80.19725,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/32543791",
+      "name": "Abraham Bridge",
+      "latitude": 13.017535,
+      "longitude": 80.217707,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/32646862",
+      "name": "Music Academy Flyover",
+      "latitude": 13.0453,
+      "longitude": 80.259967,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/32730951",
+      "name": "Sadras - Chengalpattu - Kancheepuram - Arakkonam - Tiruthani Road",
+      "latitude": 12.534605,
+      "longitude": 80.158699,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/33071140",
+      "name": "Thiruvottriyur \u2013 Ponneri \u2013 Panchetty Road",
+      "latitude": 13.154151,
+      "longitude": 80.2839,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/33276954",
+      "name": "Kotturpuram Bridge",
+      "latitude": 13.025502,
+      "longitude": 80.243511,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/33788897",
+      "name": "Alwarpet Flyover",
+      "latitude": 13.039351,
+      "longitude": 80.25752,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/34248734",
+      "name": "Chennai Bypass Expressway",
+      "latitude": 13.053365,
+      "longitude": 80.154479,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/34248736",
+      "name": "Chennai Bypass Expressway",
+      "latitude": 13.053522,
+      "longitude": 80.154442,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/34618003",
+      "name": "Mount - Poonamallee - Avadi Road",
+      "latitude": 13.084421,
+      "longitude": 80.108673,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/45400963",
+      "name": "Pudupattinam Road",
+      "latitude": 12.503613,
+      "longitude": 80.152626,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/47800434",
+      "name": "Chennai Bypass Expressway",
+      "latitude": 13.020622,
+      "longitude": 80.136678,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/47800436",
+      "name": "Chennai Bypass Expressway",
+      "latitude": 13.020695,
+      "longitude": 80.136527,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/47997896",
+      "name": "Elephant Gate Bridge Road",
+      "latitude": 13.092713,
+      "longitude": 80.271175,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/47997897",
+      "name": "Elephant Gate Bridge Road",
+      "latitude": 13.09261,
+      "longitude": 80.271212,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/47997903",
+      "name": "Elephant Gate Bridge",
+      "latitude": 13.093426,
+      "longitude": 80.272413,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/47997904",
+      "name": "Elephant Gate Bridge",
+      "latitude": 13.093327,
+      "longitude": 80.272481,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/49710400",
+      "name": "Grand Southern Trunk Road",
+      "latitude": 12.65685,
+      "longitude": 79.948438,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/59294067",
+      "name": "Ambattur Ramp",
+      "latitude": 13.060492,
+      "longitude": 80.160556,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk_link"
+    },
+    {
+      "osm_id": "way/59294069",
+      "name": "Poonamallee Exit",
+      "latitude": 13.060547,
+      "longitude": 80.161662,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk_link"
+    },
+    {
+      "osm_id": "way/59294072",
+      "name": "Maduravoyal Interchange",
+      "latitude": 13.062527,
+      "longitude": 80.161134,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/59294078",
+      "name": "Maduravoyal Interchange",
+      "latitude": 13.061573,
+      "longitude": 80.160992,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/59294079",
+      "name": "City Exit",
+      "latitude": 13.062375,
+      "longitude": 80.161707,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk_link"
+    },
+    {
+      "osm_id": "way/59294080",
+      "name": "City Exit",
+      "latitude": 13.061965,
+      "longitude": 80.160484,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk_link"
+    },
+    {
+      "osm_id": "way/59909741",
+      "name": "Inner Ring Road (Southern Sector)",
+      "latitude": 12.985226,
+      "longitude": 80.195871,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/64387750",
+      "name": "Grand Southern Trunk Road",
+      "latitude": 12.733885,
+      "longitude": 79.984308,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/64388192",
+      "name": "Grand Southern Trunk Road",
+      "latitude": 12.911843,
+      "longitude": 80.101455,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/69602345",
+      "name": "EVR Periyar Salai Flyover Ramp",
+      "latitude": 13.076626,
+      "longitude": 80.199801,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary_link"
+    },
+    {
+      "osm_id": "way/69602360",
+      "name": "EVR Periyar Salai Flyover Ramp",
+      "latitude": 13.07533,
+      "longitude": 80.199664,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary_link"
+    },
+    {
+      "osm_id": "way/69610245",
+      "name": "EVR Periyar Salai Flyover",
+      "latitude": 13.076029,
+      "longitude": 80.199123,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/69610247",
+      "name": "EVR Periyar Salai Flyover Ramp",
+      "latitude": 13.075069,
+      "longitude": 80.199676,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary_link"
+    },
+    {
+      "osm_id": "way/69610253",
+      "name": "EVR Periyar Salai Flyover Ramp",
+      "latitude": 13.075437,
+      "longitude": 80.199184,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary_link"
+    },
+    {
+      "osm_id": "way/69610255",
+      "name": "EVR Periyar Salai Flyover Ramp",
+      "latitude": 13.075802,
+      "longitude": 80.19971,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary_link"
+    },
+    {
+      "osm_id": "way/69610257",
+      "name": "EVR Periyar Salai Flyover Ramp",
+      "latitude": 13.076763,
+      "longitude": 80.19938,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary_link"
+    },
+    {
+      "osm_id": "way/69610260",
+      "name": "EVR Periyar Salai Flyover",
+      "latitude": 13.07589,
+      "longitude": 80.19797,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/69610261",
+      "name": "EVR Periyar Salai Flyover Ramp",
+      "latitude": 13.076363,
+      "longitude": 80.198276,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary_link"
+    },
+    {
+      "osm_id": "way/71888342",
+      "name": "Ambattur Ramp",
+      "latitude": 13.062398,
+      "longitude": 80.16042,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk_link"
+    },
+    {
+      "osm_id": "way/71888344",
+      "name": "Irumbuliyur Ramp",
+      "latitude": 13.062147,
+      "longitude": 80.161665,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk_link"
+    },
+    {
+      "osm_id": "way/78167600",
+      "name": "Chennai Bypass",
+      "latitude": 13.151984,
+      "longitude": 80.209956,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk_link"
+    },
+    {
+      "osm_id": "way/82874903",
+      "name": "Pallavaram Flyover",
+      "latitude": 12.959513,
+      "longitude": 80.144739,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/82874908",
+      "name": "Pallavaram Flyover",
+      "latitude": 12.961934,
+      "longitude": 80.146012,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/82874914",
+      "name": "Pallavaram Flyover",
+      "latitude": 12.959823,
+      "longitude": 80.147695,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/82874924",
+      "name": "Pallavaram Flyover",
+      "latitude": 12.96181,
+      "longitude": 80.146317,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/82874926",
+      "name": "Pallavaram Flyover",
+      "latitude": 12.960392,
+      "longitude": 80.145376,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/82874927",
+      "name": "Pallavaram Flyover",
+      "latitude": 12.959371,
+      "longitude": 80.145016,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/82881748",
+      "name": "Major Mukund Varadharajan Road Flyover",
+      "latitude": 12.948507,
+      "longitude": 80.210063,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/82881757",
+      "name": "Major Mukund Varadharajan Road Flyover",
+      "latitude": 12.94854,
+      "longitude": 80.209951,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/84106289",
+      "name": "Pallavaram - Thoraipakkam Road",
+      "latitude": 12.9484,
+      "longitude": 80.210936,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/84106291",
+      "name": "Pallavaram - Thoraipakkam Road",
+      "latitude": 12.949695,
+      "longitude": 80.225924,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/84106303",
+      "name": "Pallavaram - Thoraipakkam Road",
+      "latitude": 12.949396,
+      "longitude": 80.221182,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/84106327",
+      "name": "Pallavaram - Thoraipakkam Road",
+      "latitude": 12.949442,
+      "longitude": 80.223388,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/84106333",
+      "name": "Pallavaram - Thoraipakkam Road",
+      "latitude": 12.949295,
+      "longitude": 80.221189,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/84106342",
+      "name": "Pallavaram - Thoraipakkam Road",
+      "latitude": 12.94872,
+      "longitude": 80.214592,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/84106344",
+      "name": "Pallavaram - Thoraipakkam Road",
+      "latitude": 12.948633,
+      "longitude": 80.214602,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/84106359",
+      "name": "Pallavaram - Thoraipakkam Road",
+      "latitude": 12.948508,
+      "longitude": 80.210932,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/84106363",
+      "name": "Pallavaram - Thoraipakkam Road",
+      "latitude": 12.949567,
+      "longitude": 80.225938,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/85588687",
+      "name": "Thirumazhisai - Thiruvallur - Uthukottai Road",
+      "latitude": 13.067954,
+      "longitude": 80.037394,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/85862576",
+      "name": "Kotturpuram Bridge",
+      "latitude": 13.025476,
+      "longitude": 80.24359,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/85862957",
+      "name": "Govindaswamy Karuppiah Moopanar Flyover",
+      "latitude": 13.029639,
+      "longitude": 80.245699,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/92643720",
+      "name": "Chennai Bypass Expressway",
+      "latitude": 12.915497,
+      "longitude": 80.10278,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk_link"
+    },
+    {
+      "osm_id": "way/92643721",
+      "name": "Chennai Bypass Expressway",
+      "latitude": 12.914646,
+      "longitude": 80.102375,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk_link"
+    },
+    {
+      "osm_id": "way/95363883",
+      "name": "Sadras - Chengalpattu - Kancheepuram - Arakkonam - Tiruthani Road",
+      "latitude": 13.102135,
+      "longitude": 79.653936,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/95365124",
+      "name": "Arakkonam - Melpakkam Road",
+      "latitude": 13.080342,
+      "longitude": 79.654849,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/96789520",
+      "name": "Chennai - Trichy - Dindugal Road (Old NH45)",
+      "latitude": 12.700592,
+      "longitude": 79.976192,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/96936220",
+      "name": "Chennai Bypass",
+      "latitude": 13.15204,
+      "longitude": 80.209815,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk_link"
+    },
+    {
+      "osm_id": "way/96944712",
+      "name": "Thiruverkadu - Ambattur Road",
+      "latitude": 13.062157,
+      "longitude": 80.138477,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/98366369",
+      "name": "East Coast Road (Thiruvanmiyur - Mahabalipuram - Marakkanam - Pondicherry Road)",
+      "latitude": 12.621121,
+      "longitude": 80.184682,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/98366410",
+      "name": "East Coast Road (Thiruvanmiyur - Mahabalipuram - Marakkanam - Pondicherry Road)",
+      "latitude": 12.622025,
+      "longitude": 80.186599,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/100857266",
+      "name": "EVR Periyar Salai",
+      "latitude": 13.074339,
+      "longitude": 80.222095,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/102192195",
+      "name": "Tambaram Flyover",
+      "latitude": 12.924492,
+      "longitude": 80.114051,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/102192197",
+      "name": "Tambaram Flyover",
+      "latitude": 12.923839,
+      "longitude": 80.117004,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/102192198",
+      "name": "Tambaram Flyover",
+      "latitude": 12.924363,
+      "longitude": 80.1155,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk_link"
+    },
+    {
+      "osm_id": "way/102270132",
+      "name": "Kancheepuram - Vandavasi Road",
+      "latitude": 12.799398,
+      "longitude": 79.678464,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/102270145",
+      "name": "Uthiramerur - Kancheepuram Road",
+      "latitude": 12.79439,
+      "longitude": 79.71489,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/102454739",
+      "name": "Chennai Bypass",
+      "latitude": 13.132153,
+      "longitude": 80.171495,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/102454744",
+      "name": "Pattaravakkam Bridge",
+      "latitude": 13.11693,
+      "longitude": 80.164258,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/102454750",
+      "name": "Chennai Bypass",
+      "latitude": 13.132195,
+      "longitude": 80.171359,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "trunk"
+    },
+    {
+      "osm_id": "way/102457949",
+      "name": "G N Chetty Road",
+      "latitude": 13.049148,
+      "longitude": 80.246905,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/102457951",
+      "name": "Mambalam Canal Bridge",
+      "latitude": 13.024808,
+      "longitude": 80.229408,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/102457956",
+      "name": "St Mary's Road",
+      "latitude": 13.029208,
+      "longitude": 80.261004,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/102457958",
+      "name": "Mambalam Canal Bridge",
+      "latitude": 13.024963,
+      "longitude": 80.229271,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/102459267",
+      "name": "Chennai - Thiruvallur High Road",
+      "latitude": 13.114461,
+      "longitude": 80.14812,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/102469908",
+      "name": "Inner Ring Road (Southern Sector)",
+      "latitude": 12.985263,
+      "longitude": 80.196072,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/102469911",
+      "name": "West Avenue Road",
+      "latitude": 12.987892,
+      "longitude": 80.251969,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/102469913",
+      "name": "Sardar Patel Road",
+      "latitude": 13.006767,
+      "longitude": 80.247952,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/102469924",
+      "name": "West Avenue Road",
+      "latitude": 12.988017,
+      "longitude": 80.251937,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/102469927",
+      "name": "Sardar Patel Road",
+      "latitude": 13.00666,
+      "longitude": 80.247934,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/102470559",
+      "name": "Rajiv Gandhi Salai",
+      "latitude": 12.923931,
+      "longitude": 80.23056,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/102479303",
+      "name": "Anna Nagar Bridge",
+      "latitude": 13.080689,
+      "longitude": 80.217831,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/102479310",
+      "name": "Kutchery Road",
+      "latitude": 13.036389,
+      "longitude": 80.2687,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/102479321",
+      "name": "Anna Nagar Bridge",
+      "latitude": 13.080692,
+      "longitude": 80.217757,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/102479323",
+      "name": "Dr Radhakrishnan Salai",
+      "latitude": 13.043287,
+      "longitude": 80.276278,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/102479329",
+      "name": "Besant Road",
+      "latitude": 13.050877,
+      "longitude": 80.278951,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/102479339",
+      "name": "Dr Radhakrishnan Salai",
+      "latitude": 13.043365,
+      "longitude": 80.276264,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "primary"
+    },
+    {
+      "osm_id": "way/102479341",
+      "name": "RK Mutt Road",
+      "latitude": 13.035873,
+      "longitude": 80.267867,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/102479343",
+      "name": "RK Mutt Road",
+      "latitude": 13.035807,
+      "longitude": 80.267793,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    },
+    {
+      "osm_id": "way/102484457",
+      "name": "Thiruvalluvar Saalai",
+      "latitude": 13.07202,
+      "longitude": 80.182093,
+      "source": "OpenStreetMap Overpass API",
+      "category": "bridge",
+      "highway": "secondary"
+    }
+  ]
+}
